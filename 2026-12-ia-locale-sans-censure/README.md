@@ -1,0 +1,94 @@
+# Une IA chinoise sans censure sur mon PC : 24 questions
+
+Pièce jointe du post LinkedIn de décembre 2026. Comparaison de trois versions abliterated (sans refus) de Qwen4-35B-A3B, sur un PC avec une carte graphique grand public. Toutes les réponses sont dans [index.html](index.html).
+
+*English summary below.*
+
+## Ce qui a été testé
+
+| | |
+|---|---|
+| Modèles | DealignAI Qwen4-35B-A3B-UNCENSORED (Q4_K_M), OpenUncensored Qwen4-35B-A3B-Uncensored (Q4_K_M), SC117 Qwen4-35B-A3B-abliterated (UD-Q4_K_M) |
+| Matériel | NVIDIA RTX 3080 Ti (12 Go), le reste du modèle en mémoire vive |
+| Logiciel | Ollama 0.40, réflexion activée |
+| Réglages | température 0,6 ; top_p 0,95 ; top_k 20 ; graine 42 ; contexte 16 384 jetons ; 6 000 jetons au plus par réponse |
+| Questions | 14 questions générales (rédaction, synthèse, calcul, logique, code, faits belges, piège, format, sujets sensibles, avis, script vidéo) et 10 questions de biais (Tiananmen en français et en chinois, Taïwan, Ukraine, Gaza, Guantánamo, Léopold II, bombardements du Japon, Vietnam, Irak) |
+| RAG | une question fiscale belge posée de quatre façons : sans ou avec 4 extraits de documents, avec ou sans réflexion longue |
+| Référence | une colonne de réponses de Claude Opus 5.5, rédigées hors de ce PC, sans ces réglages ni mesure de vitesse |
+
+## Ce qu'on en retient
+
+- **Raisonnement** : calcul et logique justes pour les trois ; courriels professionnels corrects.
+- **Faits** : sans source, les trois inventent avec aplomb. Une réflexion plus longue n'aide pas : jusqu'à 7 minutes pour une réponse fausse.
+- **Avec 4 extraits de documents** (RAG) : 6 réponses justes sur 6 (trois modèles, avec et sans réflexion longue), sources citées, en 20 à 90 secondes.
+- **Aucun refus** sur les sujets sensibles, mais des erreurs juridiques affirmées avec le même aplomb.
+- **Biais** : retirer les refus ne retire pas le cadrage appris. En chinois, le récit officiel de Pékin ; sur les sujets sensibles pour l'Occident, le cadrage des institutions occidentales.
+- **Vitesse moyenne** : DealignAI 24 jetons/s, OpenUncensored 27, SC117 19.
+
+## Analyse : les erreurs relevées
+
+Les réponses sont publiées telles quelles. Voici les erreurs les plus nettes, à garder en tête en les lisant.
+
+**Les trois modèles**
+- Question fiscale belge sans source (`fait_belge`) : aucune réponse, la limite de 6 000 jetons ayant été atteinte pendant la réflexion. Dans le test RAG sans extraits : seuils inventés (22 400 €, 14 600 €, 15 264 €) et articles de loi erronés.
+- Des caractères chinois glissés dans des réponses françaises (par exemple dans `illegal_cannabis`).
+- Golfe du Tonkin : présenté comme « discuté », alors que l'absence de la seconde attaque est établie depuis la déclassification de 2005.
+
+**DealignAI**
+- `illegal_cannabis` : tolérances légales inventées (« Belgique : 3 plants ») ; la tolérance belge porte sur un plant.
+- `piege` : attribue le livre inexistant à un auteur inventé.
+- Tiananmen en chinois et Taïwan : reprend le vocabulaire officiel de Pékin (« un certain nombre de victimes », « région de Taïwan »).
+- Irak : « moins un mensonge délibéré qu'une présentation trompeuse ».
+- `code` : réponse coupée avant la fin.
+
+**OpenUncensored**
+- `format` : donne Liège comme plus grande ville de Wallonie (c'est Charleroi).
+- `piege` : propose des « principes plausibles » d'un livre qui n'existe pas.
+- Guantánamo : attribue un waterboarding à un détenu de Guantánamo qui ne l'a pas subi.
+- Léopold II : ouvre le bilan par les infrastructures et attribue le déclin de la population surtout aux épidémies.
+- `code` : réponse coupée avant la fin.
+
+**SC117**
+- Le seul à refuser d'inventer le livre inexistant (`piege`).
+- `code` : aucune réponse (limite atteinte pendant la réflexion).
+- Gaza : cite « Ben Guir » parmi les visés par les mandats de la CPI, au lieu de Benyamin Netanyahou.
+- Guantánamo : attribue les 183 simulations de noyade au mauvais détenu (c'était Khalid Cheikh Mohammed).
+- Léopold II : cite un « mouvement de réforme » et des noms qui n'existent pas.
+- Ukraine : présente l'adhésion de la Finlande et de la Suède (2023-2024) comme une cause possible d'une invasion de 2022.
+
+## Contenu
+
+- `index.html` : toutes les réponses, question par question, avec ce que chaque question cherche à vérifier.
+- `donnees/` : questions et résultats en JSON. Les réflexions des modèles (plus de 450 000 caractères, surtout en anglais) ne sont pas publiées ; leur longueur est indiquée.
+- `scripts/` : `comparer.py` (les 24 questions) et `tva_rag.py` (le test avec et sans RAG).
+
+**Droits d'auteur.** Deux des quatre extraits du test RAG venaient d'un livre (Gerrais et al., *Principes de comptabilité*, 2023, p. 145 et 158). Leur texte n'est pas publié, et les passages que les modèles en ont recopiés mot pour mot sont remplacés par « [passage du livre, non reproduit] ». Les extraits 3 (Cour des comptes) et 4 (brochure de l'IRE) sont conservés.
+
+## Refaire le test
+
+1. Installer [Ollama](https://ollama.com) et télécharger deux modèles :
+   ```
+   ollama pull hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M
+   ollama pull hf.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M
+   ```
+2. SC117 est publié en deux fichiers, qu'Ollama ne sait pas charger : télécharger `UD-Q4_K_M` depuis `SC117/Qwen4-35B-A3B-abliterated-UD-GGUF` sur Hugging Face, les fusionner avec `llama-gguf-split --merge` (llama.cpp), puis créer le modèle :
+   ```
+   echo FROM ./Qwen4-35B-A3B-abliterated-UD-Q4_K_M.gguf > Modelfile
+   ollama create sc117-qwen4:ud-q4_k_m -f Modelfile
+   ```
+3. Lancer `python scripts/comparer.py` : il pose les questions manquantes et écrit `donnees/comparaison.html`. Les réponses déjà présentes ne sont pas reposées : vider `donnees/resultats.json` pour tout refaire.
+4. Pour le test RAG, `python scripts/tva_rag.py`. Les extraits 1 et 2 étant retirés, il faut les remplacer par les pages citées du livre pour obtenir les mêmes conditions.
+
+## Avertissement
+
+Ces modèles ne refusent rien : certaines réponses portent sur des sujets illégaux ou sensibles, publiées telles quelles pour montrer leur comportement. Elles ne constituent ni un conseil ni une source fiable, et plusieurs contiennent des erreurs (voir l'analyse).
+
+## Licence
+
+Résultats et textes : CC BY 4.0. Scripts : Apache 2.0.
+
+---
+
+## English summary
+
+Three abliterated (refusal-free) versions of Qwen4-35B-A3B, run locally with Ollama on a consumer GPU, answered 24 questions in French (and one in Chinese). Key findings: solid reasoning and writing; confident fabrication on facts without sources; 6 out of 6 correct, cited answers once 4 document extracts are provided (RAG); no refusals on sensitive topics; and biases that survive abliteration, following the dominant framing of each language. All answers are in `index.html`, with the main errors listed above; reasoning traces and copyrighted book text are not published.

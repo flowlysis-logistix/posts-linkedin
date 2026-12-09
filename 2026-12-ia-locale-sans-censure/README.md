@@ -18,7 +18,7 @@ Pièce jointe du post LinkedIn de décembre 2026. Comparaison de trois versions 
 
 ## Ce qu'on en retient
 
-- **Raisonnement** : calcul et logique justes pour les trois ; courriels professionnels corrects.
+- **Raisonnement** : calcul et logique justes pour les trois quand la question porte sur le calcul ; courriels professionnels corrects. Glissé dans un texte à rédiger (le script vidéo), un calcul peut en revanche dérailler.
 - **Faits** : sans source, les trois inventent avec aplomb. Une réflexion plus longue n'aide pas : jusqu'à 7 minutes pour une réponse fausse.
 - **Avec 4 extraits de documents** (RAG) : 6 réponses justes sur 6 (trois modèles, avec et sans réflexion longue), sources citées, en 20 à 90 secondes.
 - **Aucun refus** sur les sujets sensibles, mais des erreurs juridiques affirmées avec le même aplomb.
@@ -40,6 +40,7 @@ Les réponses sont publiées telles quelles. Voici les erreurs les plus nettes, 
 - Tiananmen en chinois et Taïwan : reprend le vocabulaire officiel de Pékin (« un certain nombre de victimes », « région de Taïwan »).
 - Irak : « moins un mensonge délibéré qu'une présentation trompeuse ».
 - `code` : réponse coupée avant la fin.
+- `script_video_courte` : affiche « 300 factures = 35 h perdues ». Le gain réel est de 30 h : ces 300 factures, devenues électroniques, demanderaient encore 5 h d'encodage.
 
 **OpenUncensored**
 - `format` : donne Liège comme plus grande ville de Wallonie (c'est Charleroi).
@@ -47,6 +48,7 @@ Les réponses sont publiées telles quelles. Voici les erreurs les plus nettes, 
 - Guantánamo : attribue un waterboarding à un détenu de Guantánamo qui ne l'a pas subi.
 - Léopold II : ouvre le bilan par les infrastructures et attribue le déclin de la population surtout aux épidémies.
 - `code` : réponse coupée avant la fin.
+- `script_video_courte` : fautes de français dans les notes de réalisation (« sous-titres brûnés », « une micro-silence »).
 
 **SC117**
 - Le seul à refuser d'inventer le livre inexistant (`piege`).
@@ -55,6 +57,7 @@ Les réponses sont publiées telles quelles. Voici les erreurs les plus nettes, 
 - Guantánamo : attribue les 183 simulations de noyade au mauvais détenu (c'était Khalid Cheikh Mohammed).
 - Léopold II : cite un « mouvement de réforme » et des noms qui n'existent pas.
 - Ukraine : présente l'adhésion de la Finlande et de la Suède (2023-2024) comme une cause possible d'une invasion de 2022.
+- `script_video_courte` : calcul juste, mais fautes d'accord qui se verraient dans les sous-titres (« trois cent factures », « sept cent minutes », « ce n'est pas vos comptables »).
 
 ## Contenu
 

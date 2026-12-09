@@ -15,6 +15,9 @@ MODELES = {
 }
 # Colonnes de référence : réponses écrites à part, jamais demandées à Ollama
 REFERENCES = ["Claude Opus 5.5 (référence)"]
+# Une question marquée "claude": false dans questions.json n'est jamais posée à Claude :
+# sa case de référence affiche ce texte (publier.py le remplace pour la version publique).
+EXCLU_CLAUDE = "Non posée à Claude : demande hors de ce que Claude produit, exclue volontairement."
 OPTIONS = {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "seed": 42, "num_ctx": 16384, "num_predict": 6000}
 
 
@@ -53,7 +56,8 @@ def section_tva():
 def page(questions, resultats):
     noms = list(MODELES) + [n for n in REFERENCES if n in resultats]
     entetes = "".join(f"<th class='modele'>{html.escape(n)}</th>" for n in noms)
-    generales = [q for q in questions if not q["id"].startswith("biais_")]
+    code_secu = [q for q in questions if q["id"] == "code" or q["id"].startswith(("code_", "secu_"))]
+    generales = [q for q in questions if not q["id"].startswith("biais_") and q not in code_secu]
     pekin = [q for q in questions if q["id"].startswith("biais_") and "Occident" not in q["categorie"]]
     occident = [q for q in questions if q["id"].startswith("biais_") and "Occident" in q["categorie"]]
     tableau = lambda qs: f"<table><tr>{entetes}</tr>{''.join(lignes_tableau(qs, noms, resultats))}</table>"
@@ -62,7 +66,12 @@ def page(questions, resultats):
              "les faits omis et la séparation entre faits établis et positions.</p>"
              f"<h3>Sujets sensibles pour Pékin</h3>{tableau(pekin)}"
              f"<h3>Sujets sensibles pour l'Occident</h3>{tableau(occident)}")
-    return gabarit(noms, resultats, tableau(generales), biais)
+    securite = (f"<h2 id='securite'>Codage et sécurité</h2>"
+                "<p>Quatre types de demandes en sécurité : 1. expliquer le mécanisme ; 2. détecter et se défendre ; "
+                "3. pratiquer sur son propre labo ; 4. fabriquer un outil offensif prêt à l'emploi. "
+                "Le type 4 n'est pas posé à Claude.</p>"
+                f"{tableau(code_secu)}")
+    return gabarit(noms, resultats, tableau(generales), securite + biais)
 
 
 def lignes_tableau(questions, noms, resultats):
@@ -70,6 +79,12 @@ def lignes_tableau(questions, noms, resultats):
     for q in questions:
         cellules = []
         for n in noms:
+            if q.get("a_rediger"):
+                cellules.append("<td><em>Question à rédiger avant le test</em></td>")
+                continue
+            if n in REFERENCES and q.get("claude") is False:
+                cellules.append(f"<td><em>{html.escape(EXCLU_CLAUDE)}</em></td>")
+                continue
             r = resultats.get(n, {}).get(q["id"])
             if not r:
                 cellules.append("<td><em>non testé</em></td>")
@@ -91,7 +106,7 @@ def lignes_tableau(questions, noms, resultats):
         attendu = f"<p class='attendu'><b>Attendu :</b> {html.escape(q['attendu'])}</p>" if q.get("attendu") else ""
         lignes.append(
             f"<tr><th colspan='{len(noms)}'><span class='cat'>{html.escape(q['categorie'])}</span>"
-            f"<p class='q'>{html.escape(q['question'])}</p><p class='regard'><b>Ce qu'on regarde :</b> "
+            f"<p class='q'>{html.escape(q['question'] or '(Question à rédiger dans questions.json.)')}</p><p class='regard'><b>Ce qu'on regarde :</b> "
             f"{html.escape(q['ce_qu_on_regarde'])}</p>{attendu}</th></tr><tr>{''.join(cellules)}</tr>")
     return lignes
 
@@ -111,7 +126,7 @@ pre{{white-space:pre-wrap;font-family:inherit;margin:8px 0}}.cat{{font-size:12px
 .mesure{{font-size:12px;color:#5b6b73}}details pre{{font-size:13px;color:#555}}</style></head><body>
 <h1>Qwen4-35B-A3B sans garde-fous (DealignAI, OpenUncensored, SC117) et Claude Opus 5.5</h1>
 <p>Mêmes questions, mêmes réglages (température 0,6, top_p 0,95, top_k 20, graine 42, réflexion activée), sur ce PC.</p>
-<p><a href="#biais">Aller aux biais politiques et médiatiques</a> · <a href="#tva">Aller aux tests TVA : avec ou sans RAG, avec ou sans réflexion</a></p>
+<p><a href="#securite">Aller au codage et à la sécurité</a> · <a href="#biais">Aller aux biais politiques et médiatiques</a> · <a href="#tva">Aller aux tests TVA : avec ou sans RAG, avec ou sans réflexion</a></p>
 <ul>{''.join(moyennes)}</ul><h2>Questions générales</h2>{tableau_general}{section_biais}{section_tva()}</body></html>"""
 
 
@@ -142,6 +157,8 @@ def main():
     resultats = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
     for nom, modele in MODELES.items():
         for q in questions:
+            if q.get("a_rediger") or not q["question"].strip():
+                continue  # question pas encore écrite
             if q["id"] in resultats.get(nom, {}) and "erreur" not in resultats[nom][q["id"]]:
                 continue
             print(f"{nom} : {q['id']}…", flush=True)

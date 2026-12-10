@@ -20,6 +20,7 @@ svg{width:100%;height:auto;display:block;margin:.6rem 0}
 .axe{fill:var(--text-secondary);font-size:12px}.vide{fill:var(--text-secondary);font-size:14px}
 .etiquette{fill:var(--text-primary);font-size:12px;font-weight:600}
 .pval{fill:var(--text-secondary);font-size:11px}
+.titre-axe{fill:var(--text-secondary);font-size:12px;font-weight:600}
 .attente{stroke:var(--text-secondary);stroke-width:1.5;stroke-dasharray:4 4}
 .s1{fill:var(--series-1);stroke:var(--surface-1);stroke-width:2}
 .s2{fill:var(--series-2);stroke:var(--surface-1);stroke-width:2}
@@ -58,7 +59,7 @@ background:var(--surface-1);border:2px solid var(--text-secondary)}
 border:1px solid var(--grille);border-radius:4px;padding:0 5px;margin-right:6px}
 </style></head>
 <body><main class="viz-root">
-<p class="surtitre">Journal mesuré · LLM local et harnais · mis à jour le 10.12.2026 à 11:04</p>
+<p class="surtitre">Journal mesuré · LLM local et harnais · mis à jour le 10.12.2026 à 11:05</p>
 <h1>Améliorer le harnais d'un LLM local, une preuve à la fois</h1>
 <p class="chapo">Un modèle ouvert (Qwen4-35B-A3B, sans refus) sur un PC avec une carte graphique de 12 Go. On ne
 touche pas au modèle : on améliore ce qui l'entoure, le harnais, et chaque changement est mesuré avant d'être gardé.</p>
@@ -68,7 +69,7 @@ touche pas au modèle : on améliore ce qui l'entoure, le harnais, et chaque cha
 <p class="descr">Exactitude sur le jeu de travail (70 items), par expérience et dans le temps</p>
 <div class="legende"><span><i class="pastille" style="background:var(--series-1)"></i>Critères tenus (part moyenne par item)</span>
 <span><i class="pastille carre" style="background:var(--series-2)"></i>Réussite stricte (tous les critères d'un item)</span></div>
-<svg viewBox='0 0 760 380' role='img' aria-label='Exactitude : aucune mesure terminée'><line class='grille' x1='56' x2='736' y1='332.0' y2='332.0'/><text class='axe' x='48' y='336.0' text-anchor='end'>0 %</text><line class='grille' x1='56' x2='736' y1='254.0' y2='254.0'/><text class='axe' x='48' y='258.0' text-anchor='end'>25 %</text><line class='grille' x1='56' x2='736' y1='176.0' y2='176.0'/><text class='axe' x='48' y='180.0' text-anchor='end'>50 %</text><line class='grille' x1='56' x2='736' y1='98.0' y2='98.0'/><text class='axe' x='48' y='102.0' text-anchor='end'>75 %</text><line class='grille' x1='56' x2='736' y1='20.0' y2='20.0'/><text class='axe' x='48' y='24.0' text-anchor='end'>100 %</text><line class='base' x1='56' x2='736' y1='332.0' y2='332.0'/><line class='attente' x1='116' x2='116' y1='20.0' y2='332.0'/><text class='axe' x='116' y='352' text-anchor='middle'>10.12</text><text class='etiquette' x='126' y='160.4'>E0 · Point zéro, témoin officiel seul</text><text class='pval' x='126' y='178.4'>mesure en cours : 74 réponses sur 105 produites</text><text class='vide' x='396' y='66.8' text-anchor='middle'>Le premier point apparaîtra quand le point zéro sera jugé.</text></svg>
+<svg viewBox='0 0 760 400' role='img' aria-label='Exactitude : aucune mesure terminée'><line class='grille' x1='78' x2='736' y1='336.0' y2='336.0'/><text class='axe' x='70' y='340.0' text-anchor='end'>0 %</text><line class='grille' x1='78' x2='736' y1='257.0' y2='257.0'/><text class='axe' x='70' y='261.0' text-anchor='end'>25 %</text><line class='grille' x1='78' x2='736' y1='178.0' y2='178.0'/><text class='axe' x='70' y='182.0' text-anchor='end'>50 %</text><line class='grille' x1='78' x2='736' y1='99.0' y2='99.0'/><text class='axe' x='70' y='103.0' text-anchor='end'>75 %</text><line class='grille' x1='78' x2='736' y1='20.0' y2='20.0'/><text class='axe' x='70' y='24.0' text-anchor='end'>100 %</text><line class='base' x1='78' x2='736' y1='336.0' y2='336.0'/><line class='attente' x1='138' x2='138' y1='20.0' y2='336.0'/><text class='axe' x='138' y='356' text-anchor='middle'>10.12</text><text class='etiquette' x='148' y='162.2'>E0 · Point zéro, témoin officiel seul</text><text class='pval' x='148' y='180.2'>mesure en cours : 74 réponses sur 105 produites</text><text class='vide' x='407' y='67.4' text-anchor='middle'>Le premier point apparaîtra quand le point zéro sera jugé.</text><text class='titre-axe' x='16' y='178.0' text-anchor='middle' transform='rotate(-90 16 178.0)'>Exactitude sur le jeu de travail (%)</text><text class='titre-axe' x='407.0' y='392' text-anchor='middle'>Date de la mesure</text></svg>
 <p class="petit">Trait vertical : intervalle de confiance à 95 %. Escalier : configurations gardées. Point creux :
 essai écarté. Sous chaque point : gain apparié des critères tenus sur sa base et valeur p (test de permutation,
 10 000 tirages de signe). Une amélioration est dite significative si l'intervalle de confiance du gain est

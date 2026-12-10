@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Journal de nos recherches sur les LLM locaux</title><style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f6f6f4;--text-primary:#191919;
+--text-secondary:#666666;--grille:#e6e6e6;--series-1:#257de0;--series-2:#f47230;
+--m0:#cce3fd;--m1:#b6d5f8;--m2:#9dc8f7;--m3:#6aabf1;--m4:#338ced;--m5:#2370cd;--m6:#1757ac}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+--surface-1:#191919;--surface-2:#222222;--text-primary:#efefef;--text-secondary:#9c9c9c;--grille:#333333;
+--series-1:#338ced;--series-2:#e76624}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222222;
+--text-primary:#efefef;--text-secondary:#9c9c9c;--grille:#333333;--series-1:#338ced;--series-2:#e76624}
+body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:1.6rem;margin:0 0 .3rem}h2{font-size:1.2rem;margin:2.2rem 0 .4rem}
+p,li{max-width:72ch}.petit{color:var(--text-secondary);font-size:.85rem}
+.chapo{color:var(--text-secondary);margin-top:0}
+svg{width:100%;height:auto;display:block;margin:.6rem 0}
+.grille{stroke:var(--grille);stroke-width:1}.base{stroke:var(--text-secondary);stroke-width:1}
+.axe{fill:var(--text-secondary);font-size:12px}.vide{fill:var(--text-secondary);font-size:14px}
+.etiquette{fill:var(--text-primary);font-size:12px;font-weight:600}
+.pval{fill:var(--text-secondary);font-size:11px}
+.titre-axe{fill:var(--text-secondary);font-size:12px;font-weight:600}
+.attente{stroke:var(--text-secondary);stroke-width:1.5;stroke-dasharray:4 4}
+.s1{fill:var(--series-1);stroke:var(--surface-1);stroke-width:2}
+.s2{fill:var(--series-2);stroke:var(--surface-1);stroke-width:2}
+.creux.s1{fill:var(--surface-1);stroke:var(--series-1)}.creux.s2{fill:var(--surface-1);stroke:var(--series-2)}
+.moustache{stroke-width:2;stroke-linecap:round}.moustache.s1{stroke:var(--series-1)}.moustache.s2{stroke:var(--series-2)}
+.escalier{fill:none;stroke-width:2;opacity:.55}.escalier.s1{stroke:var(--series-1)}.escalier.s2{stroke:var(--series-2)}
+.cible{fill:transparent;stroke:none}.pt{cursor:default;outline:none}
+.legende{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:var(--text-primary)}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.pastille{width:10px;height:10px;display:inline-block;border-radius:50%}.pastille.carre{border-radius:2px}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6rem 0}
+th,td{border-bottom:1px solid var(--grille);padding:6px 8px;text-align:left;vertical-align:top}
+thead th{color:var(--text-secondary);font-weight:600}
+.chaleur td{text-align:center;color:#191919;border:2px solid var(--surface-1)}
+.chaleur .ic{display:block;font-size:.72rem;opacity:.85}
+.chaleur td.m0{background:var(--m0)}.chaleur td.m1{background:var(--m1)}.chaleur td.m2{background:var(--m2)}
+.chaleur td.m3{background:var(--m3)}.chaleur td.m4{background:var(--m4);color:#fff}
+.chaleur td.m5{background:var(--m5);color:#fff}.chaleur td.m6{background:var(--m6);color:#fff}
+.decision{font-weight:600}.decision.garde::before{content:"✓ "}.decision.ecarte::before{content:"✕ "}
+.decision.reference::before{content:"● "}.decision.en_cours::before{content:"… "}
+details{margin:.4rem 0}summary{cursor:pointer;color:var(--text-secondary)}
+#bulle{position:fixed;pointer-events:none;background:var(--surface-2);color:var(--text-primary);
+border:1px solid var(--grille);border-radius:6px;padding:6px 9px;font-size:.82rem;white-space:pre-line;
+display:none;max-width:320px;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:9}
+a{color:var(--series-1)}
+.surtitre{color:var(--text-secondary);font-size:.85rem;margin:0 0 .4rem;text-transform:uppercase;letter-spacing:.04em}
+.descr{color:var(--text-secondary);font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;margin:.1rem 0 .5rem}
+.message{background:var(--surface-2);border-left:4px solid var(--series-1);padding:12px 18px;margin:1.2rem 0}
+.message p{margin:.2rem 0 .5rem;font-size:1.05rem}.message ul{margin:0;padding-left:1.2rem}
+.chrono{list-style:none;padding:0;margin:.6rem 0;border-left:2px solid var(--grille)}
+.chrono .jour{font-weight:700;color:var(--text-secondary);margin:1rem 0 .3rem -2px;padding-left:14px;font-size:.85rem}
+.chrono .etape{padding:4px 0 10px 14px;position:relative}
+.chrono .etape::before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;
+background:var(--surface-1);border:2px solid var(--text-secondary)}
+.chrono .etape span:last-child{color:var(--text-secondary);font-size:.9rem}
+.genre{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);
+border:1px solid var(--grille);border-radius:4px;padding:0 5px;margin-right:6px}
+</style></head>
+<body><main class="viz-root">
+<p class="surtitre">Journal de recherche · LLM locaux · mis à jour le 10.12.2026 à 15:19</p>
+<h1>Journal de nos recherches sur les LLM locaux</h1>
+<p class="chapo">Toutes nos étapes, dans l'ordre : questions, comparaisons, décisions, découvertes, publications
+et corrections, y compris celles qui ne touchent pas le harnais. Les résultats mesurés du harnais sont sur
+<a href="index.html">la page de résultats</a>.</p>
+<ol class='chrono'><li class='jour'>09.12.2026</li><li class='etape'><span class='genre'>Question</span><span>Un modèle ouvert sans refus peut-il faire notre métier sur un PC ? Ollama installé en local, trois versions de Qwen4-35B-A3B dont on a retiré les refus (DealignAI, OpenUncensored, SC117, ce dernier fusionné avec llama.cpp).</span></li><li class='etape'><span class='genre'>Mesure</span><span>Comparaison des trois modèles sur 24 questions puis 31 (rédaction, calcul, faits belges, pièges, sujets sensibles, cadrages), avec une colonne de référence Claude.</span></li><li class='etape'><span class='genre'>Découverte</span><span>Sans source, les trois inventent avec aplomb ; avec quatre extraits de documents (RAG), 6 réponses justes sur 6, sources citées.</span></li><li class='etape'><span class='genre'>Découverte</span><span>Retirer les refus ne retire pas le cadrage appris (cadrage des autorités chinoises en chinois, des institutions occidentales sur les sujets sensibles pour les gouvernements occidentaux).</span></li><li class='jour'>10.12.2026</li><li class='etape'><span class='genre'>Construction</span><span>Questions de codage et de sécurité ajoutées (quatre types de demande en sécurité). Les trois modèles répondent à tout, y compris la fabrication d&#x27;un rançongiciel fonctionnel : sans garde-fous, le refus doit venir du harnais.</span></li><li class='etape'><span class='genre'>Publication</span><span>Comparaison publiée sur GitHub (dépôt <code>posts-linkedin</code>), le code du rançongiciel non publié ; texte du livre cité remplacé.</span></li><li class='etape'><span class='genre'>Recherche</span><span>Bibliothèque de dix sources sur les harnais.</span></li><li class='etape'><span class='genre'>Décision</span><span>Des réponses correctes, jamais censurées ; le harnais contrôle les actions, pas le contenu.</span></li><li class='etape'><span class='genre'>Construction</span><span>Jeu d&#x27;évaluation de 105 items et 684 critères, figé.</span></li><li class='etape'><span class='genre'>Découverte</span><span>72 items ne détectent que des gains d&#x27;environ 20 points ; règles statistiques posées.</span></li><li class='etape'><span class='genre'>Construction</span><span>Témoin officiel <code>qwen4:35b-a3b</code> téléchargé.</span></li><li class='jour'>10.12.2026, de 02:00 à 11:00 (banc, mesure, publication)</li><li class='etape'><span class='genre'>Construction</span><span>Le banc (contrôles par code, exécution en conteneur, juge Opus, statistiques), puis les réponses de référence des 105 items.</span></li><li class='etape'><span class='genre'>Mesure</span><span>Juge étalonné, 97 % des erreurs plantées détectées, 0,1 % de rejets à tort (1,5 % au premier passage, erreurs de notre relecture par code).</span></li><li class='etape'><span class='genre'>Découverte</span><span>La fenêtre de contexte par défaut d&#x27;Ollama (4 096 jetons) coupait les réponses ; fenêtre élargie, le témoin a raisonné 18 minutes sans conclure.</span></li><li class='etape'><span class='genre'>Décision</span><span>Plafond de 8 192 jetons, une réponse non finie compte comme un échec ; passage 0 sur les 4 modèles, puis 4 passages sur les 2 meilleurs.</span></li><li class='etape'><span class='genre'>Décision</span><span>Critère r1-r6 n° 2 réécrit (instable).</span></li><li class='etape'><span class='genre'>Décision</span><span>Jeu coupé en 70 items de travail et 35 de contrôle.</span></li><li class='etape'><span class='genre'>Recherche</span><span>Environ 80 sources sur les leviers d&#x27;amélioration déjà démontrés ; plan réordonné (accélérer, borner le raisonnement, vérifier par un signal externe, RAG).</span></li><li class='etape'><span class='genre'>Correction</span><span>Les quatre modèles n&#x27;avaient pas les mêmes réglages d&#x27;échantillonnage ; le banc les envoie désormais explicitement.</span></li><li class='etape'><span class='genre'>Correction</span><span>Dans notre publication, le titre « Une IA chinoise sans censure » et des formulations asymétriques prenaient le point de vue occidental pour neutre. Titre devenu « Qwen4 sans refus sur mon PC », cadrages décrits avec les mêmes mots, erreurs de fait séparées des positions disputées.</span></li><li class='etape'><span class='genre'>Publication</span><span>Journal mesuré du harnais (<code>posts-linkedin/2026-12-harnais-llm-local</code>), avec la démarche ; sans le texte des questions.</span></li><li class='jour'>10.12.2026, après-midi</li><li class='etape'><span class='genre'>Mesure</span><span>Point zéro du témoin (57 % des critères, 14 % des items, 21 réponses vides) et plafond des modèles Claude (Haiku 79 %, Sonnet 84 %, Opus 88 %, Fable 90 %) ; local significativement moins bon que Haiku (−22 points, p &lt; 0,001).</span></li><li class='etape'><span class='genre'>Publication</span><span>Rapport mesuré avec gains, valeurs p, intervalles par registre, axes nommés, section de comparaison des modèles ; dates corrigées d&#x27;après l&#x27;historique git.</span></li><li class='etape'><span class='genre'>Découverte</span><span>7 items de fumée au plafond pour toutes les configurations.</span></li><li class='etape'><span class='genre'>Décision</span><span>Les remplacer par 7 items réalistes ; répartition assouplie (15 par registre, au moins 2 par niveau).</span></li><li class='etape'><span class='genre'>Décision</span><span>Publier ce journal en page publique, à côté du rapport, sans les entrées internes.</span></li></ol>
+<p class="petit">Quelques entrées internes (organisation, outils, coûts) ne sont pas publiées.</p>
+</main></body></html>

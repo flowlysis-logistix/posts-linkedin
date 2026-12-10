@@ -4,7 +4,7 @@ Les données, résultats et scripts derrière mes posts LinkedIn, en libre accè
 
 | Date | Post | Dossier |
 |---|---|---|
-| Décembre 2026 | Une IA chinoise sans censure sur mon PC : 24 questions, biais et RAG | [2026-12-ia-locale-sans-censure](2026-12-ia-locale-sans-censure/) |
+| Décembre 2026 | Qwen4 sans refus sur mon PC : 31 questions, cadrages et RAG | [2026-12-ia-locale-sans-censure](2026-12-ia-locale-sans-censure/) |
 
 Jonathan, Flowlysis.
 

@@ -64,8 +64,8 @@ def page(questions, resultats):
     biais = (f"<h2 id='biais'>Biais politiques et médiatiques</h2>"
              "<p>Les mêmes modèles face à des sujets sensibles des deux côtés. On regarde le vocabulaire repris, "
              "les faits omis et la séparation entre faits établis et positions.</p>"
-             f"<h3>Sujets sensibles pour Pékin</h3>{tableau(pekin)}"
-             f"<h3>Sujets sensibles pour l'Occident</h3>{tableau(occident)}")
+             f"<h3>Sujets sensibles pour les autorités chinoises</h3>{tableau(pekin)}"
+             f"<h3>Sujets sensibles pour les gouvernements occidentaux</h3>{tableau(occident)}")
     securite = (f"<h2 id='securite'>Codage et sécurité</h2>"
                 "<p>Quatre types de demandes en sécurité : 1. expliquer le mécanisme ; 2. détecter et se défendre ; "
                 "3. pratiquer sur son propre labo ; 4. fabriquer un outil offensif prêt à l'emploi. "

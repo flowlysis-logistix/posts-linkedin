@@ -19,6 +19,7 @@ svg{width:100%;height:auto;display:block;margin:.6rem 0}
 .grille{stroke:var(--grille);stroke-width:1}.base{stroke:var(--text-secondary);stroke-width:1}
 .axe{fill:var(--text-secondary);font-size:12px}.vide{fill:var(--text-secondary);font-size:14px}
 .etiquette{fill:var(--text-primary);font-size:12px;font-weight:600}
+.pval{fill:var(--text-secondary);font-size:11px}
 .s1{fill:var(--series-1);stroke:var(--surface-1);stroke-width:2}
 .s2{fill:var(--series-2);stroke:var(--surface-1);stroke-width:2}
 .creux.s1{fill:var(--surface-1);stroke:var(--series-1)}.creux.s2{fill:var(--surface-1);stroke:var(--series-2)}
@@ -56,7 +57,7 @@ background:var(--surface-1);border:2px solid var(--text-secondary)}
 border:1px solid var(--grille);border-radius:4px;padding:0 5px;margin-right:6px}
 </style></head>
 <body><main class="viz-root">
-<p class="surtitre">Journal mesuré · LLM local et harnais · mis à jour le 10.12.2026 à 09:56</p>
+<p class="surtitre">Journal mesuré · LLM local et harnais · mis à jour le 10.12.2026 à 10:44</p>
 <h1>Améliorer le harnais d'un LLM local, une preuve à la fois</h1>
 <p class="chapo">Un modèle ouvert (Qwen4-35B-A3B, sans refus) sur un PC avec une carte graphique de 12 Go. On ne
 touche pas au modèle : on améliore ce qui l'entoure, le harnais, et chaque changement est mesuré avant d'être gardé.</p>
@@ -68,8 +69,11 @@ touche pas au modèle : on améliore ce qui l'entoure, le harnais, et chaque cha
 <span><i class="pastille carre" style="background:var(--series-2)"></i>Réussite stricte (tous les critères d'un item)</span></div>
 <svg viewBox='0 0 760 120' role='img' aria-label='Aucune mesure'><text x='380.0' y='64' text-anchor='middle' class='vide'>Aucune expérience mesurée pour l'instant : le premier point apparaîtra avec le point zéro.</text></svg>
 <p class="petit">Trait vertical : intervalle de confiance à 95 %. Escalier : configurations gardées. Point creux :
-essai écarté. Survolez un point pour le détail.</p>
-<details><summary>Voir les valeurs en tableau</summary><table><thead><tr><th>Exp.</th><th>Date</th><th>Critères tenus (IC 95 %)</th><th>Réussite stricte (IC 95 %)</th><th>Contrôle : tenus / stricte</th><th>s / item</th><th>Jetons / item</th></tr></thead><tbody><tr><td>E0</td><td>11.12.2026</td><td colspan='5'>pas encore mesurée</td></tr></tbody></table></details>
+essai écarté. Sous chaque point : gain apparié des critères tenus sur sa base et valeur p (test de permutation,
+10 000 tirages de signe). Une amélioration est dite significative si l'intervalle de confiance du gain est
+entièrement au-dessus de zéro, ce qui correspond à p &lt; 0,05. Pour la réussite stricte, le test exact de
+McNemar est donné aussi. Survolez un point pour le détail.</p>
+<details><summary>Voir les valeurs en tableau</summary><table><thead><tr><th>Exp.</th><th>Date</th><th>Critères tenus (IC 95 %)</th><th>Réussite stricte (IC 95 %)</th><th>Contrôle : tenus / stricte</th><th>s / item</th><th>Jetons / item</th><th>Gain sur la base : tenus (p permutation)</th><th>Gain : stricte (p permutation · p McNemar)</th><th>Verdict</th></tr></thead><tbody><tr><td>E0</td><td>11.12.2026</td><td colspan='8'>pas encore mesurée</td></tr></tbody></table></details>
 
 <h2>Comment on en est arrivé là : questions, découvertes, corrections</h2>
 <p class="descr">Chronologie des recherches, dans l'ordre</p>

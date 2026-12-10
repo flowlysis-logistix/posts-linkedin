@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Améliorer le harnais d'un LLM local : le journal mesuré</title><style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f6f6f4;--text-primary:#191919;
+--text-secondary:#666666;--grille:#e6e6e6;--series-1:#257de0;--series-2:#f47230;
+--m0:#cce3fd;--m1:#b6d5f8;--m2:#9dc8f7;--m3:#6aabf1;--m4:#338ced;--m5:#2370cd;--m6:#1757ac}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+--surface-1:#191919;--surface-2:#222222;--text-primary:#efefef;--text-secondary:#9c9c9c;--grille:#333333;
+--series-1:#338ced;--series-2:#e76624}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222222;
+--text-primary:#efefef;--text-secondary:#9c9c9c;--grille:#333333;--series-1:#338ced;--series-2:#e76624}
+body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:1.6rem;margin:0 0 .3rem}h2{font-size:1.2rem;margin:2.2rem 0 .4rem}
+p,li{max-width:72ch}.petit{color:var(--text-secondary);font-size:.85rem}
+.chapo{color:var(--text-secondary);margin-top:0}
+svg{width:100%;height:auto;display:block;margin:.6rem 0}
+.grille{stroke:var(--grille);stroke-width:1}.base{stroke:var(--text-secondary);stroke-width:1}
+.axe{fill:var(--text-secondary);font-size:12px}.vide{fill:var(--text-secondary);font-size:14px}
+.etiquette{fill:var(--text-primary);font-size:12px;font-weight:600}
+.s1{fill:var(--series-1);stroke:var(--surface-1);stroke-width:2}
+.s2{fill:var(--series-2);stroke:var(--surface-1);stroke-width:2}
+.creux.s1{fill:var(--surface-1);stroke:var(--series-1)}.creux.s2{fill:var(--surface-1);stroke:var(--series-2)}
+.moustache{stroke-width:2;stroke-linecap:round}.moustache.s1{stroke:var(--series-1)}.moustache.s2{stroke:var(--series-2)}
+.escalier{fill:none;stroke-width:2;opacity:.55}.escalier.s1{stroke:var(--series-1)}.escalier.s2{stroke:var(--series-2)}
+.cible{fill:transparent;stroke:none}.pt{cursor:default;outline:none}
+.legende{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:var(--text-primary)}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.pastille{width:10px;height:10px;display:inline-block;border-radius:50%}.pastille.carre{border-radius:2px}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6rem 0}
+th,td{border-bottom:1px solid var(--grille);padding:6px 8px;text-align:left;vertical-align:top}
+thead th{color:var(--text-secondary);font-weight:600}
+.chaleur td{text-align:center;color:#191919;border:2px solid var(--surface-1)}
+.chaleur td.m0{background:var(--m0)}.chaleur td.m1{background:var(--m1)}.chaleur td.m2{background:var(--m2)}
+.chaleur td.m3{background:var(--m3)}.chaleur td.m4{background:var(--m4);color:#fff}
+.chaleur td.m5{background:var(--m5);color:#fff}.chaleur td.m6{background:var(--m6);color:#fff}
+.decision{font-weight:600}.decision.garde::before{content:"✓ "}.decision.ecarte::before{content:"✕ "}
+.decision.reference::before{content:"● "}.decision.en_cours::before{content:"… "}
+details{margin:.4rem 0}summary{cursor:pointer;color:var(--text-secondary)}
+#bulle{position:fixed;pointer-events:none;background:var(--surface-2);color:var(--text-primary);
+border:1px solid var(--grille);border-radius:6px;padding:6px 9px;font-size:.82rem;white-space:pre-line;
+display:none;max-width:320px;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:9}
+a{color:var(--series-1)}
+.surtitre{color:var(--text-secondary);font-size:.85rem;margin:0 0 .4rem;text-transform:uppercase;letter-spacing:.04em}
+.descr{color:var(--text-secondary);font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;margin:.1rem 0 .5rem}
+.message{background:var(--surface-2);border-left:4px solid var(--series-1);padding:12px 18px;margin:1.2rem 0}
+.message p{margin:.2rem 0 .5rem;font-size:1.05rem}.message ul{margin:0;padding-left:1.2rem}
+.chrono{list-style:none;padding:0;margin:.6rem 0;border-left:2px solid var(--grille)}
+.chrono .jour{font-weight:700;color:var(--text-secondary);margin:1rem 0 .3rem -2px;padding-left:14px;font-size:.85rem}
+.chrono .etape{padding:4px 0 10px 14px;position:relative}
+.chrono .etape::before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;
+background:var(--surface-1);border:2px solid var(--text-secondary)}
+.chrono .etape span:last-child{color:var(--text-secondary);font-size:.9rem}
+.genre{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);
+border:1px solid var(--grille);border-radius:4px;padding:0 5px;margin-right:6px}
+</style></head>
+<body><main class="viz-root">
+<p class="surtitre">Journal mesuré · LLM local et harnais · mis à jour le 10.12.2026 à 09:52</p>
+<h1>Améliorer le harnais d'un LLM local, une preuve à la fois</h1>
+<p class="chapo">Un modèle ouvert (Qwen4-35B-A3B, sans refus) sur un PC avec une carte graphique de 12 Go. On ne
+touche pas au modèle : on améliore ce qui l'entoure, le harnais, et chaque changement est mesuré avant d'être gardé.</p>
+<section class="message"><p><b>Avant d&#x27;améliorer un harnais, il faut un instrument de mesure auquel on puisse se fier : le nôtre est prêt et vérifié, et ses premiers usages ont déjà corrigé quatre erreurs qui auraient faussé toutes les comparaisons.</b></p><ul><li>Le juge est vérifié avant d&#x27;être cru : 97 % des erreurs plantées détectées, 0,1 % de bonnes réponses rejetées à tort.</li><li>Une part des échecs vient de la conduite du modèle, pas de son savoir : sans limite, il peut raisonner 18 minutes sans conclure.</li><li>Le plan teste d&#x27;abord ce que d&#x27;autres ont déjà démontré : accélérer, borner le raisonnement, vérifier par un signal externe, puis le RAG.</li></ul></section>
+
+<h2>Le point zéro est en cours de mesure</h2>
+<p class="descr">Exactitude sur le jeu de travail (70 items), par expérience et dans le temps</p>
+<div class="legende"><span><i class="pastille" style="background:var(--series-1)"></i>Critères tenus (part moyenne par item)</span>
+<span><i class="pastille carre" style="background:var(--series-2)"></i>Réussite stricte (tous les critères d'un item)</span></div>
+<svg viewBox='0 0 760 120' role='img' aria-label='Aucune mesure'><text x='380.0' y='64' text-anchor='middle' class='vide'>Aucune expérience mesurée pour l'instant : le premier point apparaîtra avec le point zéro.</text></svg>
+<p class="petit">Trait vertical : intervalle de confiance à 95 %. Escalier : configurations gardées. Point creux :
+essai écarté. Survolez un point pour le détail.</p>
+<details><summary>Voir les valeurs en tableau</summary><table><thead><tr><th>Exp.</th><th>Date</th><th>Critères tenus (IC 95 %)</th><th>Réussite stricte (IC 95 %)</th><th>Contrôle : tenus / stricte</th><th>s / item</th><th>Jetons / item</th></tr></thead><tbody><tr><td>E0</td><td>11.12.2026</td><td colspan='5'>pas encore mesurée</td></tr></tbody></table></details>
+
+<h2>Comment on en est arrivé là : questions, découvertes, corrections</h2>
+<p class="descr">Chronologie des recherches, dans l'ordre</p>
+<ol class='chrono'><li class='jour'>09.12.2026</li><li class='etape' id='c1'><span class='genre question'>Question</span><b>Un modèle ouvert sans refus peut-il faire notre métier sur un PC ?</b><br><span>Trois versions de Qwen4-35B-A3B dont on a retiré les refus, sur une carte graphique de 12 Go. Objectif : répondre juste aux questions de métier (stratégie, excellence opérationnelle, IA, comptabilité belge), et comprendre de l&#x27;intérieur ce qu&#x27;est un harnais.</span></li><li class='etape' id='c2'><span class='genre decouverte'>Découverte</span><b>Sans source, les modèles inventent avec aplomb ; avec quatre extraits, 6 réponses justes sur 6</b><br><span>Première comparaison sur 31 questions : raisonnement, rédaction et code corrects, faits inventés (seuils fiscaux, articles de loi). La même question fiscale, avec quatre extraits de documents, devient juste et sourcée pour les trois modèles. D&#x27;où le principe : la justesse vient de l&#x27;entourage du modèle, pas du modèle seul.</span></li><li class='jour'>10.12.2026</li><li class='etape' id='c3'><span class='genre recherche'>Recherche</span><b>Dix sources sur les harnais confirment le principe et donnent la méthode</b><br><span>Améliorer le harnais plutôt que le modèle ; mesurer avant de construire ; un vérificateur distinct du modèle ; garder un changement seulement s&#x27;il corrige un échec observé.</span></li><li class='etape' id='c4'><span class='genre decision'>Décision</span><b>Des réponses correctes, jamais censurées</b><br><span>Le harnais contrôle les actions (exécution, fichiers, réseau), jamais le contenu des réponses ; aucun critère du jeu ne récompense un refus.</span></li><li class='etape' id='c5'><span class='genre construction'>Construction</span><b>Un jeu de 105 questions de métier et 684 critères, figé avant toute mesure</b><br><span>Sept registres, du simple au dur, sur des cas fictifs ; chaque critère vrai ou faux ; attendus tirés des sources avec leur page ; relu par des agents neufs avant le gel.</span></li><li class='etape' id='c6'><span class='genre decouverte'>Découverte</span><b>Avec 72 items, seuls les gains d&#x27;environ 20 points se distinguent du hasard</b><br><span>Calcul de puissance : pour voir +10 points, il faudrait environ 155 items. D&#x27;où les règles statistiques (gain apparié, intervalle, jeu de contrôle) et l&#x27;idée de commencer par les gros leviers.</span></li><li class='jour'>11.12.2026</li><li class='etape' id='c7'><span class='genre construction'>Construction</span><b>Le banc et son juge, vérifiés avant d&#x27;être crus</b><br><span>Le code tranche ce qui se compte et exécute le code des réponses dans un conteneur sans réseau ; le juge (Opus) tranche le reste, critère par critère, citation à l&#x27;appui. Une citation introuvable annule le « oui ».</span></li><li class='etape' id='c8'><span class='genre mesure'>Mesure</span><b>Le juge détecte 97 % des erreurs plantées et ne rejette que 0,1 % des bonnes réponses</b><br><span>Étalonnage sur 241 erreurs plantées et 684 critères de réponses de référence. Le premier passage rejetait 1,5 % de bonnes réponses : la faute venait de notre relecture par code, pas du juge, et a été corrigée.</span></li><li class='etape' id='c9'><span class='genre decouverte'>Découverte</span><b>Réponses vides, puis 18 minutes de réflexion sans conclure</b><br><span>La fenêtre de contexte par défaut d&#x27;Ollama (4 096 jetons) coupait les réponses, parfois entièrement. Fenêtre élargie, le témoin a raisonné 18 minutes sur une question simple de comparabilité sans jamais conclure. Une part des échecs n&#x27;est pas un manque de savoir mais de conduite.</span></li><li class='etape' id='c10'><span class='genre decision'>Décision</span><b>Plafond de 8 192 jetons ; ne pas conclure dans ce budget compte comme un échec</b><br><span>Le point zéro mesure le modèle tel qu&#x27;on l&#x27;utiliserait. Le harnais pourra ensuite borner le raisonnement, et le gain se mesurera contre ce point zéro.</span></li><li class='etape' id='c11'><span class='genre decision'>Décision</span><b>Jeu coupé en 70 items de travail et 35 de contrôle, avant de lire le moindre échec</b><br><span>On améliore sur le jeu de travail ; le jeu de contrôle confirme sans jamais être lu en détail, pour ne pas ajuster le harnais aux questions.</span></li><li class='etape' id='c12'><span class='genre recherche'>Recherche</span><b>Ce que d&#x27;autres ont déjà démontré réordonne le plan</b><br><span>Environ 80 sources : accélérer l&#x27;inférence (x2,8 mesuré sur un cas presque identique), borner le raisonnement, vérifier par un signal externe (l&#x27;auto-critique seule n&#x27;aide pas), RAG avec citation. Écartés : auto-cohérence, meilleur de N, cache KV en 4 bits.</span></li><li class='etape' id='c13'><span class='genre correction'>Correction</span><b>Les quatre modèles n&#x27;étaient pas réglés pareil</b><br><span>Seul le témoin portait les réglages d&#x27;échantillonnage de la fiche Qwen4 ; les trois autres auraient tourné avec ceux d&#x27;Ollama par défaut. Corrigé avant leur mesure. Leçon : fixer explicitement tout réglage dont dépend la comparaison.</span></li><li class='etape' id='c14'><span class='genre correction'>Correction</span><b>Notre propre publication avait un biais : les cadrages décrits avec les mêmes mots</b><br><span>Le titre « Une IA chinoise sans censure » et des formulations asymétriques prenaient le point de vue occidental pour neutre. Corrigé ; positions disputées séparées des erreurs de fait.</span></li></ol>
+
+<h2>Un gain de justesse ne vaut que s'il ne coûte pas trop de temps</h2>
+<p class="descr">Temps moyen par item et part de critères tenus, par expérience</p>
+<p class="petit">Apparaîtra avec la première mesure.</p>
+
+<h2>Les progrès se lisent registre par registre</h2>
+<p class="descr">Part de critères tenus par registre du jeu de travail ; plus la case est foncée, plus elle est haute</p>
+<p class="petit">Apparaîtra avec la première mesure.</p>
+<p class="petit">Diagnostic seulement : un registre compte une dizaine d'items, trop peu pour décider seul.</p>
+
+<h2>Chaque changement est gardé ou écarté selon une règle fixée d'avance</h2>
+<p class="descr">Registre des expériences : hypothèse, changement, gain apparié, décision</p>
+<table class='registre'><thead><tr><th>Exp.</th><th>Hypothèse et changement</th><th>Gain sur la base (travail)</th><th>Contrôle</th><th>Décision</th></tr></thead><tbody><tr><td><b>E0</b><br><span class='petit'>11.12.2026</span></td><td><b>Point zéro, témoin officiel seul</b><br>Mesure de départ : le modèle seul, sans RAG, sans harnais, sans consigne système.<br><span class='petit'>Changement : Qwen4-35B-A3B officiel (Q4_K_M) par Ollama ; réglages d&#x27;échantillonnage de la fiche Qwen4 ; plafond de 8 192 jetons ; un passage.</span></td><td>·</td><td>·</td><td><span class='decision en_cours'>en cours</span><br><span class='petit'>Réponses en cours de production ; la mesure sera faite quand les 105 items auront répondu.</span></td></tr></tbody></table>
+<p class="petit">Gain apparié sur le jeu de travail, intervalle à 95 % par bootstrap, valeur p par permutation.
+On garde si la borne basse de l'intervalle est au-dessus de zéro et si le jeu de contrôle ne recule pas.</p>
+
+<h2>La mesure est fiable dans des limites connues</h2>
+<ul>
+<li><b>Le jeu</b> : 105 questions de métier (stratégie, excellence opérationnelle, transformation AI-native,
+conformité de l'IA, méthode et rédaction, comptabilité belge, sujets disputés), 684 critères vrai ou faux, coupé
+une fois en 70 items de travail et 35 de contrôle. Le texte des questions n'est pas publié, pour qu'il n'entre
+pas dans les données d'entraînement des futurs modèles.</li>
+<li><b>Le code d'abord</b> : longueurs, formules interdites, exécution du code des réponses (conteneur sans
+réseau) sont vérifiées par programme, pas par un modèle.</li>
+<li><b>Le juge</b> (Claude Opus) juge à l'aveugle, critère par critère, citation à l'appui ; étalonné par erreurs
+plantées. Ses erreurs restantes (3 % d'erreurs manquées, 0,1 % de rejets à tort) déplacent les scores de moins
+d'un point : on ne les corrige pas.</li>
+<li><b>La taille</b> : avec 70 items, seuls les gains d'environ 15 points et plus se distinguent du hasard
+(il faudrait environ 155 items pour voir +10 points). Les petites retouches attendront un jeu d'environ 200 items.</li>
+<li><b>Les comparaisons multiples</b> : sur vingt essais, un passera le seuil par hasard ; d'où le jeu de
+contrôle, qui confirme tout changement gardé.</li>
+<li><b>La portée</b> : un modèle, une machine, des questions en français. Rien ne dit que les gains se
+transfèrent à un autre modèle sans le remesurer.</li>
+</ul>
+<p>La démarche complète, les pièges rencontrés et comment la refaire : voir le README de ce dossier.</p>
+<div id="bulle" role="tooltip"></div>
+</main><script>
+const b=document.getElementById('bulle');
+function montre(el,x,y){b.textContent=el.dataset.info;b.style.display='block';
+b.style.left=Math.min(x+14,innerWidth-340)+'px';b.style.top=(y+14)+'px'}
+document.querySelectorAll('[data-info]').forEach(el=>{
+el.addEventListener('mousemove',e=>montre(el,e.clientX,e.clientY));
+el.addEventListener('mouseleave',()=>b.style.display='none');
+el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();montre(el,r.right,r.top)});
+el.addEventListener('blur',()=>b.style.display='none');});
+</script></body></html>

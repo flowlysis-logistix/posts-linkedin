@@ -5,6 +5,7 @@ Les données, résultats et scripts derrière mes posts LinkedIn, en libre accè
 | Date | Post | Dossier |
 |---|---|---|
 | Décembre 2026 | Qwen4 sans refus sur mon PC : 31 questions, cadrages et RAG | [2026-12-ia-locale-sans-censure](2026-12-ia-locale-sans-censure/) |
+| Décembre 2026 | Améliorer le harnais d'un LLM local, une preuve à la fois : journal mesuré | [2026-12-harnais-llm-local](2026-12-harnais-llm-local/) |
 
 Jonathan, Flowlysis.
 

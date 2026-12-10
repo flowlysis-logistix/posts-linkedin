@@ -116,9 +116,6 @@ coût multiplié), cache compressé en 4 bits.
    réglage dont dépend la comparaison.
 4. **Votre propre code de vérification se trompe aussi.** C'est l'étalonnage du juge qui
    a révélé nos erreurs de relecture, et un bogue dans une réponse de référence.
-5. **Le biais est aussi chez celui qui mesure.** Notre première publication décrivait les
-   cadrages chinois et occidentaux avec des mots différents. Décrivez tous les camps avec
-   les mêmes mots, et séparez les erreurs de fait des positions disputées.
 
 ## Ce qui est publié ici
 

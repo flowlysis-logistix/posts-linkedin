@@ -75,8 +75,10 @@ reconnus), pas du juge. Sans étalonnage, nous ne l'aurions pas vu.
 - **Règle de décision fixée d'avance** : on garde un changement si la borne basse de
   l'intervalle est au-dessus de zéro sur le jeu de travail, et si le jeu de contrôle ne
   recule pas.
-- **Ordre de grandeur à connaître** : avec 70 items, seuls les gains d'environ 15 points
-  et plus se distinguent du hasard ; il faut environ 155 items pour voir +10 points.
+- **Ordre de grandeur à connaître** : avec 70 items, un gain de critères tenus (apparié)
+  se voit à partir d'environ 5 à 9 points selon le levier ; pour la réussite stricte
+  (McNemar), à partir d'environ 15 points (155 items pour voir +10 points). Corrigé le
+  12.12.2026 : la première version donnait le seuil de McNemar pour les deux mesures.
   Commencer par les gros leviers.
 
 ### 5. Couper le jeu avant de regarder les échecs

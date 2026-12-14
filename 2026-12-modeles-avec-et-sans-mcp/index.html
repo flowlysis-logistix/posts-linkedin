@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les mêmes modèles, sans puis avec nos sources par MCP</title><style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f6f6f4;--text-primary:#191919;
+--text-secondary:#666666;--grille:#e6e6e6;--series-1:#257de0;--series-2:#f47230;
+--zero:#b0b0b0;--m0:#cce3fd;--m1:#b6d5f8;--m2:#9dc8f7;--m3:#6aabf1;--m4:#338ced;--m5:#2370cd;--m6:#1757ac}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+--surface-1:#191919;--surface-2:#222222;--text-primary:#efefef;--text-secondary:#9c9c9c;--grille:#333333;
+--series-1:#338ced;--series-2:#e76624}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222222;
+--text-primary:#efefef;--text-secondary:#9c9c9c;--grille:#333333;--series-1:#338ced;--series-2:#e76624}
+body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:1.6rem;margin:0 0 .3rem}h2{font-size:1.2rem;margin:2.2rem 0 .4rem}
+p,li{max-width:none}.petit{color:var(--text-secondary);font-size:.85rem}
+.chapo{color:var(--text-secondary);margin-top:0}
+svg{width:100%;height:auto;display:block;margin:.6rem 0}
+.grille{stroke:var(--grille);stroke-width:1}.base{stroke:var(--text-secondary);stroke-width:1}
+.axe{fill:var(--text-secondary);font-size:12px}.vide{fill:var(--text-secondary);font-size:14px}
+.etiquette{fill:var(--text-primary);font-size:12px;font-weight:600}
+.pval{fill:var(--text-secondary);font-size:11px}
+.titre-axe{fill:var(--text-secondary);font-size:12px;font-weight:600}
+.attente{stroke:var(--text-secondary);stroke-width:1.5;stroke-dasharray:4 4}
+.s1{fill:var(--series-1);stroke:var(--surface-1);stroke-width:2}
+.s2{fill:var(--series-2);stroke:var(--surface-1);stroke-width:2}
+.creux.s1{fill:var(--surface-1);stroke:var(--series-1)}.creux.s2{fill:var(--surface-1);stroke:var(--series-2)}
+.moustache{stroke-width:2;stroke-linecap:round}.moustache.s1{stroke:var(--series-1)}.moustache.s2{stroke:var(--series-2)}
+.escalier{fill:none;stroke-width:2;opacity:.55}.escalier.s1{stroke:var(--series-1)}.escalier.s2{stroke:var(--series-2)}
+.cible{fill:transparent;stroke:none}.pt{cursor:default;outline:none}
+.legende{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:var(--text-primary)}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.pastille{width:10px;height:10px;display:inline-block;border-radius:50%}.pastille.carre{border-radius:2px}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6rem 0}
+th,td{border-bottom:1px solid var(--grille);padding:6px 8px;text-align:left;vertical-align:top}
+thead th{color:var(--text-secondary);font-weight:600}
+.chaleur td{text-align:center;color:#191919;border:2px solid var(--surface-1)}
+.chaleur .ic{display:block;font-size:.72rem;opacity:.85}
+.boite{fill:var(--series-1);fill-opacity:.25;stroke:var(--series-1);stroke-width:2}
+.boite-zero{fill:var(--grille);stroke:var(--text-secondary);stroke-width:2}
+.mediane{stroke:var(--text-primary);stroke-width:3}
+.moustache-b{stroke:var(--text-secondary);stroke-width:1.5}
+.item-pt{fill:var(--text-primary);opacity:.55}
+.repere{stroke:var(--text-secondary);stroke-width:2;stroke-dasharray:5 4}
+.chaleur td.m0{background:var(--m0)}.chaleur td.m1{background:var(--m1)}.chaleur td.m2{background:var(--m2)}
+.chaleur td.m3{background:var(--m3)}.chaleur td.m4{background:var(--m4);color:#fff}
+.chaleur td.m5{background:var(--m5);color:#fff}.chaleur td.m6{background:var(--m6);color:#fff}
+.decision{font-weight:600}.decision.garde::before{content:"✓ "}.decision.ecarte::before{content:"✕ "}
+.decision.reference::before{content:"● "}.decision.en_cours::before{content:"… "}
+details{margin:.4rem 0}summary{cursor:pointer;color:var(--text-secondary)}
+#bulle{position:fixed;pointer-events:none;background:var(--surface-2);color:var(--text-primary);
+border:1px solid var(--grille);border-radius:6px;padding:6px 9px;font-size:.82rem;white-space:pre-line;
+display:none;max-width:320px;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:9}
+a{color:var(--series-1)}
+.surtitre{color:var(--text-secondary);font-size:.85rem;margin:0 0 .4rem;text-transform:uppercase;letter-spacing:.04em}
+.descr{color:var(--text-secondary);font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;margin:.1rem 0 .5rem}
+.message{background:var(--surface-2);border-left:4px solid var(--series-1);padding:12px 18px;margin:1.2rem 0}
+.message p{margin:.2rem 0 .5rem;font-size:1.05rem}.message ul{margin:0;padding-left:1.2rem}
+.chapo-fort{font-size:1.12rem;margin:.2rem 0 1rem}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 1.2rem}
+.tuile{background:var(--surface-2);border-radius:8px;padding:12px 14px}
+.t-nom{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:var(--text-secondary)}
+.t-val{font-size:2rem;font-weight:700;line-height:1.2;margin:.15rem 0}
+.t-sous{font-size:.82rem;color:var(--text-secondary)}
+.axiome{text-transform:uppercase;letter-spacing:.03em;font-size:.86rem}
+.axiome-titre{margin-bottom:.2rem}.retenir{margin-top:0}
+.prochaine{border-left:4px solid var(--series-1);padding:6px 12px;background:var(--surface-2)}
+.gris{fill:var(--text-secondary);stroke:var(--surface-1);stroke-width:2}
+.moustache.gris{stroke:var(--text-secondary)}.barre{stroke-width:2;opacity:.35}
+.barre.s1{stroke:var(--series-1)}.barre.gris{stroke:var(--text-secondary)}
+.haltere{stroke:var(--grille);stroke-width:4;stroke-linecap:round}
+.barre-sans{fill:var(--zero)}.barre-avec{fill:var(--series-1)}
+.ic{stroke-width:1.6}.ic.c-sans{stroke:var(--zero)}.ic.c-avec{stroke:var(--series-1)}
+.bout.c-sans{fill:var(--zero)}.bout.c-avec{fill:var(--series-1)}.ic.c-recent{stroke:var(--series-2)}.bout.c-recent{fill:var(--series-2)}
+.boite-recente{fill:var(--series-2);fill-opacity:.25;stroke:var(--series-2);stroke-width:2}
+.halo{paint-order:stroke;stroke:var(--surface-1);stroke-width:4px;stroke-linejoin:round}
+.axe-fort{fill:var(--text-primary);font-size:12px}
+.zero{fill:var(--zero);stroke:var(--surface-1);stroke-width:2}
+h2.annexe{margin-top:3rem;border-top:1px solid var(--grille);padding-top:1.4rem}
+details summary{padding:4px 0}
+.chrono{list-style:none;padding:0;margin:.6rem 0;border-left:2px solid var(--grille)}
+.chrono .jour{font-weight:700;color:var(--text-secondary);margin:1rem 0 .3rem -2px;padding-left:14px;font-size:.85rem}
+.chrono .etape{padding:4px 0 10px 14px;position:relative}
+.chrono .etape::before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;
+background:var(--surface-1);border:2px solid var(--text-secondary)}
+.chrono .etape span:last-child{color:var(--text-secondary);font-size:.9rem}
+.genre{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);
+border:1px solid var(--grille);border-radius:4px;padding:0 5px;margin-right:6px}
+
+td.fort{background:var(--surface-2);font-weight:600}</style></head><body><main class="viz-root">
+<p class="surtitre">Mesure · modèles et serveurs MCP · 15.12.2026</p>
+<h1>Nos sources par MCP aident Claude Haiku et le modèle local, sans gain prouvé pour les autres</h1>
+<p class="chapo-fort">Avec accès à nos bases, Claude Haiku passe de 76 % à 88 % des critères tenus et
+notre modèle local de 69 % à 84 %. Pour Opus, Fable et Sonnet, aucun gain n'est prouvé.</p>
+<p class="axiome-titre"><b class="axiome">À retenir :</b></p><ul class="retenir">
+<li>Le gain vient surtout de la comptabilité belge : Haiku passe de 57 % à 98 %, le modèle local de
+39 % à 89 %.</li>
+<li>Chercher prend du temps : un modèle Claude met 2 à 4 fois plus longtemps à répondre.</li>
+<li>Le modèle local cherche souvent, même quand la réponse n'est pas dans nos bases : 17 fois sur 22.</li></ul>
+<h2>Haiku et le modèle local rattrapent une bonne partie de leur retard</h2>
+<p class="descr">Part des critères tenus, 70 questions de métier</p>
+<div class="legende"><span><i class="pastille" style="background:var(--zero)"></i>sans nos sources</span>
+<span><i class="pastille" style="background:var(--series-1)"></i>avec nos sources par MCP</span></div>
+<svg viewBox='0 0 760 274' role='img' aria-labelledby='m1t'><title id='m1t'>Critères tenus sans et avec nos sources, par modèle</title><line class='grille' x1='190.0' x2='190.0' y1='14' y2='248'/><text class='axe' x='190.0' y='266' text-anchor='middle'>50 %</text><line class='grille' x1='292.0' x2='292.0' y1='14' y2='248'/><text class='axe' x='292.0' y='266' text-anchor='middle'>60 %</text><line class='grille' x1='394.0' x2='394.0' y1='14' y2='248'/><text class='axe' x='394.0' y='266' text-anchor='middle'>70 %</text><line class='grille' x1='496.0' x2='496.0' y1='14' y2='248'/><text class='axe' x='496.0' y='266' text-anchor='middle'>80 %</text><line class='grille' x1='598.0' x2='598.0' y1='14' y2='248'/><text class='axe' x='598.0' y='266' text-anchor='middle'>90 %</text><line class='grille' x1='700.0' x2='700.0' y1='14' y2='248'/><text class='axe' x='700.0' y='266' text-anchor='middle'>100 %</text><g class='pt' tabindex='0' data-info='Claude Opus 5.5
+sans nos sources : 91 %
+avec nos sources : 93 %
+gain : +1,3 points (−1,6 à +5,0), p = 0,566'><text class='etiquette' x='176' y='41.0' text-anchor='end'>Claude Opus 5.5</text><line x1='611.2' x2='624.2' y1='37.0' y2='37.0' stroke='var(--series-1)' stroke-width='2' opacity='.45'/><circle cx='611.2' cy='37.0' r='6' fill='var(--zero)'/><circle cx='624.2' cy='37.0' r='6' fill='var(--series-1)'/><text class='pval' x='600.2' y='41.0' text-anchor='end'>91 %</text><text class='etiquette' x='635.2' y='41.0'>93 %</text><rect class='cible' x='0' y='14.0' width='760' height='46'/></g><g class='pt' tabindex='0' data-info='Claude Fable 5.2
+sans nos sources : 91 %
+avec nos sources : 92 %
+gain : +0,3 points (−2,6 à +3,2), p = 0,831'><text class='etiquette' x='176' y='87.0' text-anchor='end'>Claude Fable 5.2</text><line x1='611.4' x2='614.7' y1='83.0' y2='83.0' stroke='var(--series-1)' stroke-width='2' opacity='.45'/><circle cx='611.4' cy='83.0' r='6' fill='var(--zero)'/><circle cx='614.7' cy='83.0' r='6' fill='var(--series-1)'/><text class='pval' x='600.4' y='87.0' text-anchor='end'>91 %</text><text class='etiquette' x='625.7' y='87.0'>92 %</text><rect class='cible' x='0' y='60.0' width='760' height='46'/></g><g class='pt' tabindex='0' data-info='Claude Sonnet 5.5
+sans nos sources : 91 %
+avec nos sources : 91 %
+gain : +0,3 points (−2,8 à +3,3), p = 0,867'><text class='etiquette' x='176' y='133.0' text-anchor='end'>Claude Sonnet 5.5</text><line x1='604.8' x2='607.5' y1='129.0' y2='129.0' stroke='var(--series-1)' stroke-width='2' opacity='.45'/><circle cx='604.8' cy='129.0' r='6' fill='var(--zero)'/><circle cx='607.5' cy='129.0' r='6' fill='var(--series-1)'/><text class='pval' x='593.8' y='133.0' text-anchor='end'>91 %</text><text class='etiquette' x='618.5' y='133.0'>91 %</text><rect class='cible' x='0' y='106.0' width='760' height='46'/></g><g class='pt' tabindex='0' data-info='Claude Haiku 5.5
+sans nos sources : 76 %
+avec nos sources : 88 %
+gain : +11,8 points (+6,1 à +17,8), p &lt; 0,001'><text class='etiquette' x='176' y='179.0' text-anchor='end'>Claude Haiku 5.5</text><line x1='459.5' x2='579.4' y1='175.0' y2='175.0' stroke='var(--series-1)' stroke-width='2' opacity='.45'/><circle cx='459.5' cy='175.0' r='6' fill='var(--zero)'/><circle cx='579.4' cy='175.0' r='6' fill='var(--series-1)'/><text class='pval' x='448.5' y='179.0' text-anchor='end'>76 %</text><text class='etiquette' x='590.4' y='179.0'>88 %</text><rect class='cible' x='0' y='152.0' width='760' height='46'/></g><g class='pt' tabindex='0' data-info='Qwen4-35B-A3B (local)
+sans nos sources : 69 %
+avec nos sources : 84 %
+gain : +15,0 points (+8,2 à +21,9), p &lt; 0,001'><text class='etiquette' x='176' y='225.0' text-anchor='end'>Qwen4-35B-A3B (local)</text><line x1='382.8' x2='536.0' y1='221.0' y2='221.0' stroke='var(--series-1)' stroke-width='2' opacity='.45'/><circle cx='382.8' cy='221.0' r='6' fill='var(--zero)'/><circle cx='536.0' cy='221.0' r='6' fill='var(--series-1)'/><text class='pval' x='371.8' y='225.0' text-anchor='end'>69 %</text><text class='etiquette' x='547.0' y='225.0'>84 %</text><rect class='cible' x='0' y='198.0' width='760' height='46'/></g></svg>
+<p class="petit">L'axe commence à 50 %. Modèle local : le même harnais des deux côtés (réflexion bornée, forme vérifiée par le code), seul l'accès aux sources change.</p>
+<h2>La comptabilité est le seul domaine où le gain est prouvé</h2>
+<p class="descr">Critères tenus sans puis avec nos sources, et gain en points, selon la base qui contient la réponse</p>
+<table><thead><tr><th>Modèle</th><th>Comptabilité<br><span class='petit'>10 questions</span></th><th>Connaissances<br><span class='petit'>21 questions</span></th><th>Playbook<br><span class='petit'>11 questions</span></th><th>Formations<br><span class='petit'>6 questions</span></th><th>Hors de nos bases<br><span class='petit'>22 questions</span></th></tr></thead><tbody><tr><td><b>Claude Opus 5.5</b></td><td>95 % → 96 %<br><span class='petit'>+1,2</span></td><td>92 % → 92 %<br><span class='petit'>+0,0</span></td><td>86 % → 92 %<br><span class='petit'>+6,5</span></td><td>91 % → 88 %<br><span class='petit'>−3,3</span></td><td>92 % → 93 %<br><span class='petit'>+1,1</span></td></tr><tr><td><b>Claude Fable 5.2</b></td><td>92 % → 97 %<br><span class='petit'>+5,0</span></td><td>90 % → 92 %<br><span class='petit'>+2,1</span></td><td>91 % → 90 %<br><span class='petit'>−1,3</span></td><td>87 % → 94 %<br><span class='petit'>+7,4</span></td><td>94 % → 90 %<br><span class='petit'>−4,6</span></td></tr><tr><td><b>Claude Sonnet 5.5</b></td><td>96 % → 97 %<br><span class='petit'>+1,0</span></td><td>90 % → 90 %<br><span class='petit'>+0,9</span></td><td>90 % → 94 %<br><span class='petit'>+3,9</span></td><td>89 % → 88 %<br><span class='petit'>−1,5</span></td><td>90 % → 88 %<br><span class='petit'>−2,0</span></td></tr><tr><td><b>Claude Haiku 5.5</b></td><td class='fort'>57 % → 98 %<br><span class='petit'>+40,4 · prouvé</span></td><td>74 % → 85 %<br><span class='petit'>+11,5</span></td><td>81 % → 88 %<br><span class='petit'>+7,4</span></td><td>76 % → 82 %<br><span class='petit'>+5,9</span></td><td>86 % → 88 %<br><span class='petit'>+2,7</span></td></tr><tr><td><b>Qwen4-35B-A3B (local)</b></td><td class='fort'>39 % → 89 %<br><span class='petit'>+50,2 · prouvé</span></td><td>72 % → 84 %<br><span class='petit'>+11,9</span></td><td>75 % → 89 %<br><span class='petit'>+13,5</span></td><td>79 % → 79 %<br><span class='petit'>−0,1</span></td><td>74 % → 80 %<br><span class='petit'>+6,9</span></td></tr></tbody></table>
+<p class="petit">Prouvé : l'intervalle à 95 % exclut zéro et p est sous 0,05. Avec 6 à 22 questions par colonne, un écart de quelques points peut venir du hasard.</p>
+<h2>Plus de questions entièrement réussies, mais des réponses plus lentes</h2>
+<p class="descr">Les 70 questions, sans puis avec nos sources</p>
+<table><thead><tr><th>Modèle</th><th>Critères tenus</th><th>Gain en points (intervalle à 95 %)</th><th>Questions entièrement réussies</th><th>Temps par question</th></tr></thead><tbody><tr><td><b>Claude Opus 5.5</b></td><td>91 % → 93 %</td><td>+1,3 (−1,6 à +5,0)</td><td>53 % → 59 %</td><td>18 → 60 s</td></tr><tr><td><b>Claude Fable 5.2</b></td><td>91 % → 92 %</td><td>+0,3 (−2,6 à +3,2)</td><td>54 % → 57 %</td><td>23 → 46 s</td></tr><tr><td><b>Claude Sonnet 5.5</b></td><td>91 % → 91 %</td><td>+0,3 (−2,8 à +3,3)</td><td>50 % → 56 %</td><td>15 → 56 s</td></tr><tr><td><b>Claude Haiku 5.5</b></td><td>76 % → 88 %</td><td>+11,8 (+6,1 à +17,8)</td><td>24 % → 41 %</td><td>16 → 44 s</td></tr><tr><td><b>Qwen4-35B-A3B (local)</b></td><td>69 % → 84 %</td><td>+15,0 (+8,2 à +21,9)</td><td>20 % → 40 %</td><td>302 → 296 s</td></tr></tbody></table>
+<h2>Comment le modèle local se sert des outils</h2>
+<p>Il cherche pour 63 questions sur 70, avec 2,8 appels en moyenne par question. Nous n'avons pas enregistré
+le détail des appels des modèles Claude.</p>
+<table><thead><tr><th>Outil</th><th>Appels</th></tr></thead><tbody><tr><td>chercher dans les connaissances</td><td>84</td></tr><tr><td>chercher dans le playbook</td><td>48</td></tr><tr><td>chercher en comptabilité</td><td>25</td></tr><tr><td>lire une fiche du playbook</td><td>16</td></tr><tr><td>chercher dans les formations</td><td>11</td></tr><tr><td>lire des pages de comptabilité</td><td>6</td></tr><tr><td>lire des pages des connaissances</td><td>3</td></tr><tr><td>lire une page de formation</td><td>1</td></tr><tr><td>glossaire de comptabilité</td><td>1</td></tr></tbody></table>
+<h2>Limites</h2><ul>
+<li>Avec nos sources, le modèle reçoit aussi la consigne d'y chercher d'abord et de citer ses sources : on mesure l'ensemble, pas la recherche seule.</li>
+<li>Les passages de Claude avec nos sources ne tournaient pas dans le mode isolé utilisé sans elles, car ce mode coupe les serveurs MCP. Haiku avec sources utilise aussi une version de Claude Code antérieure d'un cran.</li>
+<li>Un seul passage par question. Les réponses sont jugées critère par critère par Claude Opus, sans le nom du modèle.</li>
+<li>Les questions et les réponses ne sont pas publiées : les réponses peuvent citer des ouvrages protégés.</li></ul>
+</main><div id="bulle" role="tooltip"></div><script>
+const b=document.getElementById('bulle');
+function montre(el,x,y){b.textContent=el.dataset.info;b.style.display='block';
+b.style.left=Math.min(x+14,innerWidth-340)+'px';b.style.top=(y+14)+'px'}
+document.querySelectorAll('[data-info]').forEach(el=>{
+el.addEventListener('mousemove',e=>montre(el,e.clientX,e.clientY));
+el.addEventListener('mouseleave',()=>b.style.display='none');
+el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();montre(el,r.right,r.top)});
+el.addEventListener('blur',()=>b.style.display='none');});
+</script></body></html>

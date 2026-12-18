@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Journal de nos recherches sur les LLM locaux</title><style>
+<title>Journal de nos recherches sur les LLM locaux</title><link rel='alternate' hreflang='en-GB' href='en/journal.html'><style>
 .viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f6f6f4;--text-primary:#191919;
 --text-secondary:#666666;--grille:#e6e6e6;--series-1:#257de0;--series-2:#f47230;
 --zero:#b0b0b0;--e1:#f47230;--e2:#00b894;--e3:#f2a600;--e4:#ee7fac;--e5:#008a17;--e6:#6a4ce2;
@@ -95,11 +95,28 @@ details summary{padding:4px 0}
 .chrono .etape::before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;
 background:var(--surface-1);border:2px solid var(--text-secondary)}
 .chrono .etape span:last-child{color:var(--text-secondary);font-size:.9rem}
+.marque.gris{fill:var(--text-secondary);stroke:none}
+.viz-root{position:relative;overflow-wrap:break-word}
+.langues{position:fixed;top:8px;right:10px;z-index:20;display:flex;align-items:center;gap:2px;margin:0;
+background:var(--surface-2);border:1px solid var(--grille);border-radius:6px;padding:2px 6px;font-size:.85rem}
+.langues a{text-decoration:none;color:var(--text-secondary);padding:2px 5px;border-radius:4px}
+.langues a[aria-current]{color:var(--text-primary);font-weight:700}
+.langues a:focus-visible{outline:2px solid var(--series-1)}
+code{overflow-wrap:anywhere}
+.tuile{min-width:0}
+@media (max-width:640px){
+.viz-root{padding:20px 14px 48px;font-size:15px}
+h1{font-size:1.3rem}h2{font-size:1.1rem}.chapo-fort{font-size:1.02rem}
+.tuiles{grid-template-columns:1fr}.t-nom{height:auto}
+table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.message{padding:10px 12px}ul,ol{padding-left:1.2rem}
+#bulle{max-width:calc(100vw - 24px)}}
 .genre{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);
 border:1px solid var(--grille);border-radius:4px;padding:0 5px;margin-right:6px}
 </style></head>
 <body><main class="viz-root">
-<p class="surtitre">Journal de recherche · LLM locaux · mis à jour le 18.12.2026 à 18:50</p>
+<nav class='langues' aria-label='Langue'><a href='journal.html' hreflang='fr' lang='fr' aria-current='page'>FR</a><span aria-hidden='true'>|</span><a href='en/journal.html' hreflang='en-GB' lang='en-GB'>EN</a></nav>
+<p class="surtitre">Journal de recherche · LLM locaux · mis à jour le 18.12.2026 à 19:28</p>
 <h1>Journal de nos recherches sur les LLM locaux</h1>
 <p class="chapo">Toutes nos étapes, dans l'ordre : questions, comparaisons, décisions, découvertes, publications
 et corrections, y compris celles qui ne touchent pas le harnais. Les résultats mesurés du harnais sont sur

@@ -39,7 +39,9 @@ retenue vient alors des résumés concordants trouvés par la recherche.
 |---|---|
 | `resultats/couts-jetons.json` | Durée, jetons et coût de location de chaque passage de 300 questions (E9 : 4,61 h, 3,36 €). |
 | `resultats/tarifs-api.yaml` | Location du DGX Spark (0,79 $/h, GPUwerk), tarifs publics des API au 15.12.2026, taux BCE (1,0846 $/€). |
-| `resultats/couts.yaml` | Prix de l'électricité (0,42 €/kWh tout compris, Wallonie), heure de consultant (150 €). |
+| `resultats/couts.yaml` | Prix de l'électricité (0,42 €/kWh tout compris, Wallonie), heure de consultant (150 €) ; coût Azure réel du serveur de recherche hébergé (clé `serveur_recherche_heberge`, lu le 19.12.2026 : 297,53 € en novembre 2026, partagé avec les autres outils du serveur) ; part Anthropic de la clé d'API du serveur, relevée dans la console d'Anthropic (`anthropic_30_jours_usd` : 851,36 $ sur les 30 derniers jours au 19.12.2026, périmètre de la clé à confirmer). |
+| `journaux/reponses/<modèle>/*.p0.json`, champ `cout_usd` | Coût par question de Claude sans sources sur les 591 questions du jeu version 4 (`banc.boucle.jeu_600`), recalculé par le script à chaque construction : passages haiku-5-5-v4a et v4b (moyenne), sonnet-5-5-v4a, opus-4-8-v4a. |
+| Prix d'achat d'une DGX Spark | 6 362,24 € hors TVA, prix actuel obtenu par Flowlysis le 19.12.2026 : cas central. Puissance comptée : 240 W en continu, pleine puissance de la machine (égale à celle de l'alimentation), relevé du 19.12.2026 ; 150 W en sensibilité. |
 | `docs/rapport/index.html` | Coût par question des modèles Claude au tarif de l'API (65 questions de travail), justesse sur les 65 questions de départ. |
 | `docs/journal.md`, 18.12.2026, 20 h 10 et 21 h 50 | Claude Haiku 5.5 et Sonnet 5.5 sans sources sur 591 questions, par domaine (indicatif). |
 | `resultats/experiences.yaml`, `resultats/lecons.yaml`, `docs/echecs-e9-r8-r10.md` | Expériences, décisions, leçons, causes d'échec en code, logique et statistique. |

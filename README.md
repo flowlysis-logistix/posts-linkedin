@@ -6,6 +6,7 @@ Les données, résultats et scripts derrière mes posts LinkedIn, en libre accè
 |---|---|---|
 | Décembre 2026 | Qwen4 sans refus sur mon PC : 31 questions, cadrages et RAG | [2026-12-ia-locale-sans-censure](2026-12-ia-locale-sans-censure/) |
 | Décembre 2026 | Améliorer le harnais d'un LLM local, une preuve à la fois : journal mesuré | [2026-12-harnais-llm-local](2026-12-harnais-llm-local/) |
+| Décembre 2026 | LLM local et harnais : rapport complet pour un comité exécutif et pour les techniciens, avec le coût et le business case | [2026-12-harnais-llm-local/rapport-complet](2026-12-harnais-llm-local/rapport-complet/) |
 | Décembre 2026 | Les mêmes modèles, sans puis avec nos sources par MCP | [2026-12-modeles-avec-et-sans-mcp](2026-12-modeles-avec-et-sans-mcp/) |
 
 Jonathan, Flowlysis.

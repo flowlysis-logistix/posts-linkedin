@@ -13,7 +13,9 @@
    "qwen_temps_median": 139.4,
    "mistral_temps_median": 505.0,
    "qwen_jetons_s": 20.04550227511376,
-   "mistral_jetons_s": 11.671416510157313
+   "mistral_jetons_s": 11.671416510157313,
+   "sonnet_tenus": 0.7709008691566832,
+   "sonnet_temps_median": 12.2
   },
   "R2": {
    "questions": 43,
@@ -27,7 +29,9 @@
    "qwen_temps_median": 122.9,
    "mistral_temps_median": 496.0,
    "qwen_jetons_s": 23.97281786254747,
-   "mistral_jetons_s": 13.04120315111005
+   "mistral_jetons_s": 13.04120315111005,
+   "sonnet_tenus": 0.7974621631598376,
+   "sonnet_temps_median": 15.2
   },
   "R3": {
    "questions": 43,
@@ -41,7 +45,9 @@
    "qwen_temps_median": 125.7,
    "mistral_temps_median": 454.2,
    "qwen_jetons_s": 23.743699656130765,
-   "mistral_jetons_s": 15.256358170147072
+   "mistral_jetons_s": 15.256358170147072,
+   "sonnet_tenus": 0.7854648581392767,
+   "sonnet_temps_median": 14.3
   },
   "R4": {
    "questions": 43,
@@ -55,7 +61,9 @@
    "qwen_temps_median": 229.5,
    "mistral_temps_median": 515.0,
    "qwen_jetons_s": 17.32130230511777,
-   "mistral_jetons_s": 9.928474575032254
+   "mistral_jetons_s": 9.928474575032254,
+   "sonnet_tenus": 0.7545865633074935,
+   "sonnet_temps_median": 21.8
   },
   "R5": {
    "questions": 43,
@@ -69,7 +77,9 @@
    "qwen_temps_median": 81.4,
    "mistral_temps_median": 153.3,
    "qwen_jetons_s": 20.09011802153738,
-   "mistral_jetons_s": 12.536739386105253
+   "mistral_jetons_s": 12.536739386105253,
+   "sonnet_tenus": 0.7953494180238366,
+   "sonnet_temps_median": 6.8
   },
   "R6": {
    "questions": 43,
@@ -83,7 +93,9 @@
    "qwen_temps_median": 283.8,
    "mistral_temps_median": 840.6,
    "qwen_jetons_s": 18.571370633404232,
-   "mistral_jetons_s": 10.000291904945135
+   "mistral_jetons_s": 10.000291904945135,
+   "sonnet_tenus": 0.6850406053894426,
+   "sonnet_temps_median": 16.1
   },
   "R7": {
    "questions": 33,
@@ -97,7 +109,9 @@
    "qwen_temps_median": 65.8,
    "mistral_temps_median": 400.0,
    "qwen_jetons_s": 20.995084710311648,
-   "mistral_jetons_s": 6.923946811687198
+   "mistral_jetons_s": 6.923946811687198,
+   "sonnet_tenus": 0.6891293891293891,
+   "sonnet_temps_median": 8.3
   },
   "R8": {
    "questions": 100,
@@ -111,7 +125,9 @@
    "qwen_temps_median": 977.4000000000001,
    "mistral_temps_median": 1941.65,
    "qwen_jetons_s": 29.872476846354786,
-   "mistral_jetons_s": 19.337573453347126
+   "mistral_jetons_s": 19.337573453347126,
+   "sonnet_tenus": 0.993,
+   "sonnet_temps_median": 16.15
   },
   "R9": {
    "questions": 100,
@@ -125,7 +141,9 @@
    "qwen_temps_median": 443.4,
    "mistral_temps_median": 821.0,
    "qwen_jetons_s": 29.962271530440493,
-   "mistral_jetons_s": 18.640485750037413
+   "mistral_jetons_s": 18.640485750037413,
+   "sonnet_tenus": 0.9566666666666667,
+   "sonnet_temps_median": 21.6
   },
   "R10": {
    "questions": 100,
@@ -139,7 +157,9 @@
    "qwen_temps_median": 104.19999999999999,
    "mistral_temps_median": 375.45,
    "qwen_jetons_s": 25.512063919954347,
-   "mistral_jetons_s": 16.59688491466028
+   "mistral_jetons_s": 16.59688491466028,
+   "sonnet_tenus": 0.9784999999999999,
+   "sonnet_temps_median": 17.1
   },
   "tout": {
    "questions": 591,
@@ -153,7 +173,9 @@
    "qwen_temps_median": 193.7,
    "mistral_temps_median": 561.6,
    "qwen_jetons_s": 27.07140212826191,
-   "mistral_jetons_s": 16.71374099990546
+   "mistral_jetons_s": 16.71374099990546,
+   "sonnet_tenus": 0.8678113858316905,
+   "sonnet_temps_median": 15.9
   }
  }
 }

@@ -13,3 +13,5 @@ Les données, résultats et scripts derrière mes posts LinkedIn, en libre accè
 Jonathan, Flowlysis.
 
 Licence : textes et résultats sous CC BY 4.0, scripts sous Apache 2.0, sauf mention contraire dans un dossier.
+
+Mesure d'audience : Microsoft Clarity, sans cookie ([vie privée](https://www.flowlysis.com/vie-privee)).

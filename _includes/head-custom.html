@@ -1,2 +1,31 @@
 <!-- Mesure d'audience de la page d'accueil : la même que celle des autres pages (sans cookie). -->
 <script>if(location.hostname==='flowlysis-logistix.github.io'){(function(c,l,a,r,i){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script','y395jqp6kx');window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'denied'})}</script>
+<!-- Dernière publication de chaque dossier (22.12.2026) : date du dernier envoi qui l'a modifié, lue chez GitHub à
+     l'ouverture de la page ; rien à tenir à jour à la main. Sans réponse de GitHub, la case garde « — ». -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var depot = 'flowlysis-logistix/posts-linkedin';
+  document.querySelectorAll('table').forEach(function (table) {
+    var tetes = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+    var col = tetes.indexOf('Dernière publication');
+    if (col < 0) return;
+    table.querySelectorAll('tbody tr').forEach(function (tr) {
+      var a = tr.querySelector('a[href]'), td = tr.cells[col];
+      if (!a || !td) return;
+      var chemin = a.getAttribute('href').replace(/^\.?\//, '').replace(/\/$/, '');
+      var cle = 'derniere-publication:' + chemin, garde = null;
+      try { garde = sessionStorage.getItem(cle); } catch (e) {}
+      if (garde) { td.textContent = garde; return; }
+      fetch('https://api.github.com/repos/' + depot + '/commits?per_page=1&path=' + encodeURIComponent(chemin))
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (c) {
+          if (!c.length) return;
+          var d = new Date(c[0].commit.committer.date).toLocaleDateString('fr-BE',
+            { timeZone: 'Europe/Brussels', day: '2-digit', month: '2-digit', year: 'numeric' }).replace(/\//g, '.');
+          td.textContent = d;
+          try { sessionStorage.setItem(cle, d); } catch (e) {}
+        }).catch(function () {});
+    });
+  });
+});
+</script>

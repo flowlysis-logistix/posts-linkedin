@@ -1,30 +1,46 @@
 <!-- Mesure d'audience de la page d'accueil : la même que celle des autres pages (sans cookie). -->
 <script>if(location.hostname==='flowlysis-logistix.github.io'){(function(c,l,a,r,i){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script','y395jqp6kx');window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'denied'})}</script>
-<!-- Dernière publication de chaque dossier (22.12.2026) : date du dernier envoi qui l'a modifié, lue chez GitHub à
-     l'ouverture de la page ; rien à tenir à jour à la main. Sans réponse de GitHub, la case garde « — ». -->
+<!-- Dernière publication de chaque dossier (22.12.2026) : date et heure du dernier envoi qui l'a modifié, lues chez
+     GitHub à l'ouverture de la page, heure de Bruxelles ; puis le tableau se trie, la plus récente en haut. Rien à tenir
+     à jour à la main. Sans réponse de GitHub, la case garde « — » et la ligne va en bas. -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var depot = 'flowlysis-logistix/posts-linkedin';
+  function texte(iso) {
+    var o = { timeZone: 'Europe/Brussels', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false };
+    var p = {};
+    new Intl.DateTimeFormat('fr-BE', o).formatToParts(new Date(iso)).forEach(function (x) { p[x.type] = x.value; });
+    return p.day + '.' + p.month + '.' + p.year + ' à ' + p.hour + ':' + p.minute;
+  }
   document.querySelectorAll('table').forEach(function (table) {
     var tetes = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
     var col = tetes.indexOf('Dernière publication');
     if (col < 0) return;
-    table.querySelectorAll('tbody tr').forEach(function (tr) {
+    var corps = table.querySelector('tbody'), lignes = Array.prototype.slice.call(corps.querySelectorAll('tr'));
+    var attentes = lignes.map(function (tr) {
       var a = tr.querySelector('a[href]'), td = tr.cells[col];
-      if (!a || !td) return;
+      if (!a || !td) return Promise.resolve();
       var chemin = a.getAttribute('href').replace(/^\.?\//, '').replace(/\/$/, '');
-      var cle = 'derniere-publication:' + chemin, garde = null;
+      var cle = 'derniere-publication-iso:' + chemin, garde = null;
       try { garde = sessionStorage.getItem(cle); } catch (e) {}
-      if (garde) { td.textContent = garde; return; }
-      fetch('https://api.github.com/repos/' + depot + '/commits?per_page=1&path=' + encodeURIComponent(chemin))
-        .then(function (r) { return r.ok ? r.json() : []; })
-        .then(function (c) {
-          if (!c.length) return;
-          var d = new Date(c[0].commit.committer.date).toLocaleDateString('fr-BE',
-            { timeZone: 'Europe/Brussels', day: '2-digit', month: '2-digit', year: 'numeric' }).replace(/\//g, '.');
-          td.textContent = d;
-          try { sessionStorage.setItem(cle, d); } catch (e) {}
-        }).catch(function () {});
+      var date = garde ? Promise.resolve(garde) :
+        fetch('https://api.github.com/repos/' + depot + '/commits?per_page=1&path=' + encodeURIComponent(chemin))
+          .then(function (r) { return r.ok ? r.json() : []; })
+          .then(function (c) {
+            var iso = c.length ? c[0].commit.committer.date : null;
+            if (iso) { try { sessionStorage.setItem(cle, iso); } catch (e) {} }
+            return iso;
+          }).catch(function () { return null; });
+      return date.then(function (iso) {
+        if (!iso) return;
+        td.textContent = texte(iso);
+        tr.setAttribute('data-publication', iso);
+      });
+    });
+    Promise.all(attentes).then(function () {
+      lignes.sort(function (x, y) {
+        return (y.getAttribute('data-publication') || '').localeCompare(x.getAttribute('data-publication') || '');
+      }).forEach(function (tr) { corps.appendChild(tr); });
     });
   });
 });

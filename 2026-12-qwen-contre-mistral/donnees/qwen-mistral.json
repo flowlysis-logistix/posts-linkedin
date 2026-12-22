@@ -18,8 +18,8 @@
    "qwen_jetons_s": 19.17610062893082,
    "mistral_jetons_s": 11.474538332400671,
    "temps_questions": 6,
-   "sonnet_tenus": 0.7709008691566832,
-   "sonnet_temps_median": 12.2
+   "sonnet_tenus": 0.856800563777308,
+   "sonnet_temps_median": 11.3
   },
   "R2": {
    "questions": 43,
@@ -38,8 +38,8 @@
    "qwen_jetons_s": 18.696048078674192,
    "mistral_jetons_s": 14.549855518444854,
    "temps_questions": 6,
-   "sonnet_tenus": 0.7974621631598376,
-   "sonnet_temps_median": 15.2
+   "sonnet_tenus": 0.842469545957918,
+   "sonnet_temps_median": 12.9
   },
   "R3": {
    "questions": 43,
@@ -58,8 +58,8 @@
    "qwen_jetons_s": 16.861989205859675,
    "mistral_jetons_s": 15.228768926925609,
    "temps_questions": 6,
-   "sonnet_tenus": 0.7854648581392767,
-   "sonnet_temps_median": 14.3
+   "sonnet_tenus": 0.7824342324342325,
+   "sonnet_temps_median": 11.1
   },
   "R4": {
    "questions": 43,
@@ -78,8 +78,8 @@
    "qwen_jetons_s": 13.21373629100293,
    "mistral_jetons_s": 9.398570643210554,
    "temps_questions": 6,
-   "sonnet_tenus": 0.7545865633074935,
-   "sonnet_temps_median": 21.8
+   "sonnet_tenus": 0.8127076411960132,
+   "sonnet_temps_median": 16.0
   },
   "R5": {
    "questions": 43,
@@ -98,8 +98,8 @@
    "qwen_jetons_s": 22.07133362871068,
    "mistral_jetons_s": 12.811374642990192,
    "temps_questions": 6,
-   "sonnet_tenus": 0.7953494180238366,
-   "sonnet_temps_median": 6.8
+   "sonnet_tenus": 0.8636204235041444,
+   "sonnet_temps_median": 8.2
   },
   "R6": {
    "questions": 43,
@@ -118,8 +118,8 @@
    "qwen_jetons_s": 10.309170670566116,
    "mistral_jetons_s": 14.425443465526609,
    "temps_questions": 6,
-   "sonnet_tenus": 0.6850406053894426,
-   "sonnet_temps_median": 16.1
+   "sonnet_tenus": 0.7871631598375785,
+   "sonnet_temps_median": 15.2
   },
   "R7": {
    "questions": 33,
@@ -138,8 +138,8 @@
    "qwen_jetons_s": 12.813936855011752,
    "mistral_jetons_s": 9.897005878867976,
    "temps_questions": 6,
-   "sonnet_tenus": 0.6891293891293891,
-   "sonnet_temps_median": 8.3
+   "sonnet_tenus": 0.7712481962481963,
+   "sonnet_temps_median": 8.4
   },
   "R8": {
    "questions": 100,
@@ -158,8 +158,8 @@
    "qwen_jetons_s": 27.880746773956137,
    "mistral_jetons_s": 22.16586195544826,
    "temps_questions": 6,
-   "sonnet_tenus": 0.993,
-   "sonnet_temps_median": 16.15
+   "sonnet_tenus": 0.998,
+   "sonnet_temps_median": 15.4
   },
   "R9": {
    "questions": 100,
@@ -178,8 +178,8 @@
    "qwen_jetons_s": 27.43434648923837,
    "mistral_jetons_s": 21.22171821305842,
    "temps_questions": 6,
-   "sonnet_tenus": 0.9566666666666667,
-   "sonnet_temps_median": 21.6
+   "sonnet_tenus": 0.9616666666666667,
+   "sonnet_temps_median": 14.1
   },
   "R10": {
    "questions": 100,
@@ -198,8 +198,8 @@
    "qwen_jetons_s": 22.223876153617148,
    "mistral_jetons_s": 19.334047252526606,
    "temps_questions": 6,
-   "sonnet_tenus": 0.9784999999999999,
-   "sonnet_temps_median": 17.1
+   "sonnet_tenus": 0.941,
+   "sonnet_temps_median": 12.0
   },
   "tout": {
    "questions": 591,
@@ -218,8 +218,8 @@
    "qwen_jetons_s": 21.414268461958617,
    "mistral_jetons_s": 17.604865298117947,
    "temps_questions": 60,
-   "sonnet_tenus": 0.8678113858316905,
-   "sonnet_temps_median": 15.9
+   "sonnet_tenus": 0.8936738858058655,
+   "sonnet_temps_median": 12.8
   }
  }
 }

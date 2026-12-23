@@ -47,9 +47,12 @@ la durée de la réponse.</p>
 serveur local, outil de calcul et code vérifié sur les questions de calcul, forme de la réponse vérifiée par le code. Longueur
 de sortie identique (65 536 jetons). Le modèle change, et avec lui le moteur, la quantification et le réglage de la réflexion ;
 chacun garde l'échantillonnage recommandé par sa fiche.</li>
-<li><b>Les questions</b> : 591, sur dix domaines ; les questions de code, de logique et de statistique sont notées par des
-tests cachés, les autres critère par critère.</li>
-<li><b>Le correcteur</b> : Claude Opus 5.5, à l'aveugle, sans le nom du modèle, avec la même consigne pour les deux.</li>
+<li><b>Les questions</b> : 591, sur dix domaines ; chaque réponse est notée critère par critère, sur 3 213 critères au
+total.</li>
+<li><b>La correction</b> : par script et par un modèle. En code, logique et statistique, des tests cachés tranchent 97 % des
+critères. Dans les sept autres domaines, un script tranche environ 7 % des critères (chiffres, forme) et Claude Opus 5.5 juge les
+autres, à l'aveugle, sans le nom du modèle, avec la même consigne pour les deux. Sur l'ensemble, environ 41 % des critères
+sont tranchés par script.</li>
 <li><b>Les conditions</b> sont fixées dans une fiche écrite avant le lancement et vérifiées à chaque lancement : mêmes
 questions, même nombre de questions à la fois, même longueur de sortie, même correcteur.</li>
 </ul>
@@ -59,7 +62,7 @@ questions, même nombre de questions à la fois, même longueur de sortie, même
 <ul>
 <li><b>Pourquoi une version Abliterated</b> : nous voulons un modèle local qui ne refuse pas de répondre. Elle a été comparée au Qwen4 original le 16.12.2026 : mêmes 300 questions, même moteur, réflexion bornée, sans nos sources. Elle tient 2,8 points de critères en plus (intervalle à 95 % : +0,8 à +4,9). L'original n'a pas été mesuré sur les 591 questions avec le harnais actuel.</li>
 <li><b>Pourquoi 591 questions</b> : 600 étaient prévues, dont 100 pour chacun des domaines code, logique et statistique, pour mieux distinguer un écart réel du hasard. Neuf questions de sujets disputés ont été retirées pour tous les modèles : leurs critères ne traitaient pas tous les camps de la même façon.</li>
-<li><b>Limites</b> : le harnais a été mis au point avec Qwen, ce qui l'avantage probablement. Mistral 5 Nano est en version preview. Le moteur change avec le modèle : les temps comparent un modèle et son moteur, pas le modèle seul. Le correcteur est un modèle Claude : il pourrait favoriser Claude Sonnet 5.6, le repère.</li>
+<li><b>Limites</b> : le harnais a été mis au point avec Qwen, ce qui l'avantage probablement. Mistral 5 Nano est en version preview. Le moteur change avec le modèle : les temps comparent un modèle et son moteur, pas le modèle seul. Les critères qui ne sont pas tranchés par script sont jugés par un modèle Claude : il pourrait favoriser Claude Sonnet 5.6, le repère.</li>
 </ul>
 <style>.panneau-fl{position:fixed;right:calc(((100vw - min(100vw,1020px)) / 2 - 190px) / 2);top:50%;transform:translateY(-50%);width:190px;box-sizing:border-box;display:block;padding:14px 16px;border:1px solid #cfdcdb;border-radius:10px;background:#f3f8f7;color:#0E3234;text-decoration:none;font:.86rem/1.45 'Nunito Sans',system-ui,-apple-system,'Segoe UI',sans-serif;z-index:5}.panneau-fl strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:.98rem;margin-bottom:.35rem}.panneau-fl span{display:block}.panneau-fl .panneau-site{margin-top:.6rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}.panneau-fl:hover,.panneau-fl:focus-visible{border-color:#0E3234;background:#e6f0ef}@media (prefers-color-scheme:dark){.panneau-fl{background:#12292b;color:#E6F0EF;border-color:#2c4a4c}.panneau-fl:hover,.panneau-fl:focus-visible{background:#183436;border-color:#E6F0EF}}@media (max-width:1479px){.panneau-fl{position:static;transform:none;width:auto;max-width:340px;margin:1.6rem 0 .6rem}}@media print{.panneau-fl{position:static;transform:none}}</style><a class="panneau-fl" href="https://www.flowlysis.com/?source=posts-linkedin" target="_blank" rel="noopener"><strong>Découvrir Flowlysis</strong><span>Nous livrons des flux opérationnels refondus, optimisés et automatisés.</span><span class="panneau-site">www.flowlysis.com</span></a><p class="petit">Cette page mesure son audience avec Microsoft Clarity, sans cookie (<a href="https://www.flowlysis.com/vie-privee">vie privée</a>).</p>
 </div></body></html>

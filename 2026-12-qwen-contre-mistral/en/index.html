@@ -46,9 +46,11 @@ overall figure weights each domain as in the 591); tokens per second: tokens wri
 a local server, a calculation tool and checked code on calculation questions, answer format checked by code. Same output length
 (65,536 tokens). The model changes, and with it the engine, the quantisation and the reasoning setting; each keeps the sampling
 recommended by its model card.</li>
-<li><b>The questions</b>: 591, across ten domains; code, logic and statistics questions are marked by hidden tests, the
-others criterion by criterion.</li>
-<li><b>The grader</b>: Claude Opus 5.5, blind, without the model's name, with the same instructions for both.</li>
+<li><b>The questions</b>: 591, across ten domains; each answer is marked criterion by criterion, on 3,213 criteria in
+total.</li>
+<li><b>Grading</b>: by script and by a model. In code, logic and statistics, hidden tests decide 97% of the criteria. In the other
+seven domains, a script decides about 7% of the criteria (figures, format) and Claude Opus 5.5 judges the rest, blind, without
+the model's name, with the same instructions for both. Overall, about 41% of the criteria are decided by script.</li>
 <li><b>The conditions</b> are set in a sheet written before the run and checked at every launch: same questions, same
 number of questions at a time, same output length, same grader.</li>
 </ul>
@@ -58,7 +60,7 @@ number of questions at a time, same output length, same grader.</li>
 <ul>
 <li><b>Why an Abliterated version</b>: we want a local model that does not refuse to answer. It was compared with the original Qwen4 on 16.12.2026: same 300 questions, same engine, capped reasoning, without our sources. It meets 2.8 points more of the criteria (95% interval: +0.8 to +4.9). The original has not been measured on the 591 questions with the current harness.</li>
 <li><b>Why 591 questions</b>: 600 were planned, including 100 for each of code, logic and statistics, to better tell a real gap from chance. Nine questions on disputed topics were removed for every model: their criteria did not treat all sides in the same way.</li>
-<li><b>Limitations</b>: the harness was developed with Qwen, which probably gives it an advantage. Mistral 5 Nano is a preview version. The engine changes with the model: the times compare a model and its engine, not the model alone. The grader is a Claude model: it could favour Claude Sonnet 5.6, the reference.</li>
+<li><b>Limitations</b>: the harness was developed with Qwen, which probably gives it an advantage. Mistral 5 Nano is a preview version. The engine changes with the model: the times compare a model and its engine, not the model alone. The criteria not decided by script are judged by a Claude model: it could favour Claude Sonnet 5.6, the reference.</li>
 </ul>
 <style>.panneau-fl{position:fixed;right:calc(((100vw - min(100vw,1020px)) / 2 - 190px) / 2);top:50%;transform:translateY(-50%);width:190px;box-sizing:border-box;display:block;padding:14px 16px;border:1px solid #cfdcdb;border-radius:10px;background:#f3f8f7;color:#0E3234;text-decoration:none;font:.86rem/1.45 'Nunito Sans',system-ui,-apple-system,'Segoe UI',sans-serif;z-index:5}.panneau-fl strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:.98rem;margin-bottom:.35rem}.panneau-fl span{display:block}.panneau-fl .panneau-site{margin-top:.6rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}.panneau-fl:hover,.panneau-fl:focus-visible{border-color:#0E3234;background:#e6f0ef}@media (prefers-color-scheme:dark){.panneau-fl{background:#12292b;color:#E6F0EF;border-color:#2c4a4c}.panneau-fl:hover,.panneau-fl:focus-visible{background:#183436;border-color:#E6F0EF}}@media (max-width:1479px){.panneau-fl{position:static;transform:none;width:auto;max-width:340px;margin:1.6rem 0 .6rem}}@media print{.panneau-fl{position:static;transform:none}}</style><a class="panneau-fl" href="https://www.flowlysis.com/?source=posts-linkedin" target="_blank" rel="noopener"><strong>Discover Flowlysis</strong><span>We deliver redesigned, optimised and automated operational flows.</span><span class="panneau-site">www.flowlysis.com</span></a><p class="petit">This page measures its audience with Microsoft Clarity, without cookies (<a href="https://www.flowlysis.com/vie-privee">privacy, in French</a>).</p>
 </div></body></html>

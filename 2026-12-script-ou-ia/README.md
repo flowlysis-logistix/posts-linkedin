@@ -3,7 +3,7 @@
 Rapport : [en ligne](https://flowlysis-logistix.github.io/posts-linkedin/2026-12-script-ou-ia/) ([English](https://flowlysis-logistix.github.io/posts-linkedin/2026-12-script-ou-ia/en/)).
 
 - **Problème 1**, où 31 509 demandes de crédit perdent du temps : un script répond exactement.
-- **Problème 2**, qui a raison dans 157 plaintes contre des banques : mesuré avec trois méthodes sans IA et avec Claude Sonnet 5.6. Notre modèle local, Qwen4, reste à mesurer.
+- **Problème 2**, qui a raison dans 157 plaintes contre des banques : mesuré avec trois méthodes sans IA avec Claude Sonnet 5.6 et avec notre modèle local, Qwen4. Aucune des deux IA ne fait mieux, de façon prouvée, que répondre toujours « le client ».
 
 ## Contenu
 

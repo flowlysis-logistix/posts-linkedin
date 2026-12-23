@@ -31,3 +31,5 @@ But : montrer quel outil convient à quel problème, script ou IA. Pas de compar
   rapport sort avec les scripts et Sonnet 5.6, dit que le modèle local n'est pas encore mesuré, et l'erreur montrée en exemple est tirée
   au sort de la même façon parmi celles de Sonnet. Une fois le modèle local mesuré, ses résultats s'ajoutent, quels qu'ils soient ; les
   trois plaintes montrées restent les mêmes.
+- **Modèle local mesuré** (23.12.2026, 23 h 40, écrit après ses résultats) : 424 réponses, aucune coupée ni manquante, notées par le même
+  script. Ajouté après coup, et signalé comme tel dans le rapport : le test apparié entre Sonnet et le modèle local.

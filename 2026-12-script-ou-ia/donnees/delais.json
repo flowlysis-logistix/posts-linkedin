@@ -1,0 +1,204 @@
+{
+ "demandes": 31509,
+ "evenements": 1202267,
+ "traces_desordonnees": 0,
+ "duree_mediane_j": 19.087739212962962,
+ "duree_moyenne_j": 21.899605591087365,
+ "total_jours": 690034.6725695718,
+ "controle_somme": 690034.6725695718,
+ "transitions": [
+  {
+   "de": "W_Call after offers [suspend]",
+   "vers": "A_Cancelled [complete]",
+   "jours": 174553.68601616897,
+   "part": 0.2529636450965003,
+   "n": 7573,
+   "mediane": 26.668771261574072
+  },
+  {
+   "de": "W_Call after offers [suspend]",
+   "vers": "W_Call after offers [resume]",
+   "jours": 106492.67178836805,
+   "part": 0.15432945041994406,
+   "n": 27633,
+   "mediane": 3.953562789351852
+  },
+  {
+   "de": "W_Call after offers [suspend]",
+   "vers": "W_Call after offers [ate_abort]",
+   "jours": 101489.56293935185,
+   "part": 0.1470789323693286,
+   "n": 21074,
+   "mediane": 3.6575727430555554
+  },
+  {
+   "de": "W_Call incomplete files [suspend]",
+   "vers": "W_Call incomplete files [resume]",
+   "jours": 39482.93828582176,
+   "part": 0.057218774440411825,
+   "n": 38670,
+   "mediane": 0.09701650462962963
+  },
+  {
+   "de": "W_Validate application [suspend]",
+   "vers": "W_Validate application [resume]",
+   "jours": 33776.11784976852,
+   "part": 0.04894843577061425,
+   "n": 33698,
+   "mediane": 0.16153649305555556
+  },
+  {
+   "de": "W_Call incomplete files [suspend]",
+   "vers": "O_Accepted [complete]",
+   "jours": 25597.984729618056,
+   "part": 0.03709666448251871,
+   "n": 4743,
+   "mediane": 2.8791073842592594
+  },
+  {
+   "de": "W_Call after offers [schedule]",
+   "vers": "A_Cancelled [complete]",
+   "jours": 22945.50052986111,
+   "part": 0.0332526776435972,
+   "n": 927,
+   "mediane": 27.019456365740737
+  },
+  {
+   "de": "W_Call after offers [suspend]",
+   "vers": "O_Create Offer [complete]",
+   "jours": 20112.99604847222,
+   "part": 0.029147804955329048,
+   "n": 3636,
+   "mediane": 2.872083726851852
+  },
+  {
+   "de": "W_Call incomplete files [suspend]",
+   "vers": "W_Call incomplete files [ate_abort]",
+   "jours": 19938.729066238426,
+   "part": 0.028895256802082117,
+   "n": 13633,
+   "mediane": 0.8134109490740742
+  },
+  {
+   "de": "W_Complete application [suspend]",
+   "vers": "W_Complete application [resume]",
+   "jours": 18307.32278212963,
+   "part": 0.026531018671795543,
+   "n": 22347,
+   "mediane": 0.10066913194444445
+  },
+  {
+   "de": "A_Concept [complete]",
+   "vers": "W_Complete application [start]",
+   "jours": 18211.074443402777,
+   "part": 0.026391535334866337,
+   "n": 15065,
+   "mediane": 1.0020429398148147
+  },
+  {
+   "de": "W_Validate application [suspend]",
+   "vers": "W_Validate application [ate_abort]",
+   "jours": 17107.595820868057,
+   "part": 0.0247923713125346,
+   "n": 12177,
+   "mediane": 0.7398173842592592
+  },
+  {
+   "de": "O_Sent (mail and online) [complete]",
+   "vers": "A_Cancelled [complete]",
+   "jours": 15146.355671886575,
+   "part": 0.021950137107580585,
+   "n": 546,
+   "mediane": 30.67489568287037
+  },
+  {
+   "de": "W_Call after offers [schedule]",
+   "vers": "W_Call after offers [withdraw]",
+   "jours": 12457.153402905093,
+   "part": 0.018052938349484342,
+   "n": 2010,
+   "mediane": 4.335162025462963
+  },
+  {
+   "de": "O_Sent (mail and online) [complete]",
+   "vers": "W_Call after offers [ate_abort]",
+   "jours": 10108.824615127314,
+   "part": 0.01464973430608026,
+   "n": 1384,
+   "mediane": 6.074658402777779
+  }
+ ],
+ "statuts": [
+  {
+   "statut": "A_Complete",
+   "jours": 479823.43489082553,
+   "part": 0.6953613404730007
+  },
+  {
+   "statut": "A_Incomplete",
+   "jours": 91967.90169347207,
+   "part": 0.13328011670920717
+  },
+  {
+   "statut": "A_Validating",
+   "jours": 65699.82133378502,
+   "part": 0.09521234793772038
+  },
+  {
+   "statut": "A_Concept",
+   "jours": 44677.94228294009,
+   "part": 0.06474738742702164
+  },
+  {
+   "statut": "A_Accepted",
+   "jours": 4767.637465474513,
+   "part": 0.006909272323549543
+  },
+  {
+   "statut": "A_Submitted",
+   "jours": 961.352041388885,
+   "part": 0.001393193819969906
+  },
+  {
+   "statut": "A_Incomplete (dernier statut)",
+   "jours": 646.6244029861112,
+   "part": 0.0009370897270686297
+  },
+  {
+   "statut": "A_Complete (dernier statut)",
+   "jours": 533.7543407175925,
+   "part": 0.0007735181461679051
+  },
+  {
+   "statut": "A_Pending (dernier statut)",
+   "jours": 387.5095668982811,
+   "part": 0.0005615798485245116
+  },
+  {
+   "statut": "A_Cancelled (dernier statut)",
+   "jours": 321.6470604745339,
+   "part": 0.00046613173694123937
+  },
+  {
+   "statut": "A_Denied (dernier statut)",
+   "jours": 246.9502920486104,
+   "part": 0.0003578809904276397
+  },
+  {
+   "statut": "A_Create Application",
+   "jours": 0.08311903935185401,
+   "part": 1.2045632292987953e-07
+  },
+  {
+   "statut": "A_Validating (dernier statut)",
+   "jours": 0.012924803240740742,
+   "part": 1.8730657682187148e-08
+  },
+  {
+   "statut": "A_Denied",
+   "jours": 0.0011547222222222221,
+   "part": 1.673426377144547e-09
+  }
+ ],
+ "secondes": 44.08804726600647
+}

@@ -9,6 +9,7 @@ Les données, résultats et scripts derrière mes posts LinkedIn, en libre accè
 | Décembre 2026 | LLM local et harnais : rapport complet pour un comité exécutif et pour les techniciens, avec le coût et le business case | [2026-12-harnais-llm-local/rapport-complet](2026-12-harnais-llm-local/rapport-complet/) | — |
 | Décembre 2026 | Qwen contre Mistral, avec le même harnais : 591 questions, dix domaines | [2026-12-qwen-contre-mistral](2026-12-qwen-contre-mistral/) | — |
 | Décembre 2026 | Les mêmes modèles, sans puis avec nos sources par MCP | [2026-12-modeles-avec-et-sans-mcp](2026-12-modeles-avec-et-sans-mcp/) | — |
+| Décembre 2026 | Script ou IA ? Deux problèmes, deux outils : demandes de crédit et plaintes bancaires | [2026-12-script-ou-ia](2026-12-script-ou-ia/) | — |
 
 Jonathan, Flowlysis.
 

@@ -1,0 +1,111 @@
+{
+ "avis": 157,
+ "nets": 129,
+ "manquants": 0,
+ "toujours client": {
+  "juste": 84,
+  "pct": 53.5,
+  "ic95": [
+   45.7,
+   61.1
+  ],
+  "nets_pct": 59.7,
+  "par_issue": {
+   "client": "84/84",
+   "banque": "0/38",
+   "partage": "0/35"
+  }
+ },
+ "mots-clés": {
+  "juste": 54,
+  "pct": 34.4,
+  "ic95": [
+   27.4,
+   42.1
+  ],
+  "nets_pct": 35.7,
+  "par_issue": {
+   "client": "25/84",
+   "banque": "17/38",
+   "partage": "12/35"
+  }
+ },
+ "Bayes naïf": {
+  "juste": 81,
+  "pct": 51.6,
+  "ic95": [
+   43.8,
+   59.3
+  ],
+  "nets_pct": 55.0,
+  "par_issue": {
+   "client": "71/84",
+   "banque": "1/38",
+   "partage": "9/35"
+  }
+ },
+ "IA": {
+  "juste": 83,
+  "pct": 52.9,
+  "ic95": [
+   45.1,
+   60.5
+  ],
+  "nets_pct": 54.3,
+  "par_issue": {
+   "client": "43/84",
+   "banque": "23/38",
+   "partage": "17/35"
+  }
+ },
+ "test": {
+  "contre": "toujours client",
+  "ia_seule": 40,
+  "ref_seule": 41,
+  "p": 1,
+  "conclusion": "non prouvé"
+ },
+ "theme_seul": {
+  "pct": 33.1,
+  "dossier_seul": 54,
+  "theme_seul": 23,
+  "p": 0.0005387801699960487
+ },
+ "par_periode": {
+  "2009-2012": "24/43",
+  "2013-2017": "22/53",
+  "2018-2025": "19/31",
+  "sans date": "18/30"
+ },
+ "jetons_ecrits": {
+  "moyenne": 1667,
+  "mediane": 1657
+ },
+ "confusion": {
+  "partage -> partage": 17,
+  "banque -> partage": 13,
+  "client -> banque": 16,
+  "banque -> banque": 23,
+  "client -> partage": 25,
+  "client -> client": 43,
+  "partage -> client": 10,
+  "partage -> banque": 8,
+  "banque -> client": 2
+ },
+ "citations_exactes": 157,
+ "secondes": {
+  "mediane": 12.459335803985596,
+  "max": 19.95615577697754
+ },
+ "coupees": [],
+ "stabilite": {
+  "n": 0,
+  "identiques": 0
+ },
+ "delais_ia": {
+  "n": 50,
+  "jours": 50,
+  "ligne": 50,
+  "les_deux": 50
+ }
+}

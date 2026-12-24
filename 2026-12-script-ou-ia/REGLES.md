@@ -33,3 +33,5 @@ But : montrer quel outil convient à quel problème, script ou IA. Pas de compar
   trois plaintes montrées restent les mêmes.
 - **Modèle local mesuré** (23.12.2026, 23 h 40, écrit après ses résultats) : 424 réponses, aucune coupée ni manquante, notées par le même
   script. Ajouté après coup, et signalé comme tel dans le rapport : le test apparié entre Sonnet et le modèle local.
+- **Stabilité de Sonnet** (24.12.2026, 4 h 02, demande de Jonathan, écrit avant ces réponses) : mêmes 30 avis que le modèle local, deux
+  appels neufs de plus par avis, même consigne. Le service en ligne ne permet pas de fixer la graine. Résultat publié quel qu'il soit.

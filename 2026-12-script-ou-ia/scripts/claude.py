@@ -23,7 +23,7 @@ def un(x):
             if 'limit' in err.lower(): arret.append(err); break
             time.sleep(5)
     return f'ÉCHEC {nom} {err}'
-T=[x for x in Q.T if not x[0].endswith(('-g2','-g3'))]
+T=Q.T   # -g2 et -g3 (stabilité) : ajoutés le 24.12.2026 ; sans graine, deux appels neufs de plus
 if '--un' in A: print(un(T[0])); sys.exit()
 t0=time.time()
 with F.ThreadPoolExecutor(6) as ex:

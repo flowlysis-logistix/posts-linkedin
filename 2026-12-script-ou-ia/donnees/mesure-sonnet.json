@@ -99,8 +99,8 @@
  },
  "coupees": [],
  "stabilite": {
-  "n": 0,
-  "identiques": 0
+  "n": 30,
+  "identiques": 24
  },
  "delais_ia": {
   "n": 50,

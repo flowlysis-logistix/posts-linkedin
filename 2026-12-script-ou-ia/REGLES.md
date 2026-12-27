@@ -39,3 +39,6 @@ But : montrer quel outil convient à quel problème, script ou IA. Pas de compar
   lignes que les IA. Même critère : durée à 0,1 jour près et bonne ligne. Temps des IA relevés le 23.12.2026. Coût de Sonnet au
   tarif public, sans cache ; ses jetons lus, non enregistrés le 23.12, ont été relevés le 27.12 en renvoyant les 50 mêmes demandes
   (50 justes sur 50 de nouveau). `scripts/memes50.py`, `scripts/jetons_sonnet.py`.
+- **Qwen4 sur une autre machine** (27.12.2026, demande de Jonathan) : les mêmes 50 demandes, même modèle, moteur, réglages et charge, sur
+  une RTX PRO 6000 Max-Q de 96 Go. Première passe écartée : une seconde série de demandes tournait en même temps sur le même serveur, ses
+  temps sont faux (elle donnait 49 justes). Refaite en entier, seule : 43 justes, chiffre publié. `scripts/cinquante_rtx.py`.

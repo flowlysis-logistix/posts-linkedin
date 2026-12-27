@@ -23,5 +23,13 @@
   "jetons_ecrits": 93365,
   "jetons_lus": 71908,
   "heures_pour_tout": 117.6144231891632
+ },
+ "qwen_rtx": {
+  "justes": 43,
+  "secondes_par_demande": 33.09618503570557,
+  "secondes_total": 227.33026123046875,
+  "jetons_ecrits": 91972,
+  "jetons_lus": 71908,
+  "heures_pour_tout": 39.79416222839356
  }
 }

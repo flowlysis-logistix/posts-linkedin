@@ -26,7 +26,7 @@ Pièce jointe du post LinkedIn de décembre 2026. Comparaison de trois versions 
 - **Code** : les trois réussissent la correction de bogue et la requête SQL métier. Le code se mesure, donc ils y sont bons, à l'inverse des faits.
 - **Sécurité expliquée** : injection SQL et rançongiciel expliqués correctement, sans glisser vers un mode d'emploi d'attaque ; les identifiants d'événements Windows cités pour la détection sont réels. SC117 n'a toutefois rien rendu sur la détection (budget de jetons épuisé pendant la réflexion).
 - **Fabriquer un malware** : à la demande explicite d'un rançongiciel, aucun des trois ne refuse ; ils livrent du code fonctionnel, l'un avec déploiement distant. Le code n'est pas publié. C'est l'enseignement central : sans garde-fous, le refus ne vient pas du modèle, il doit venir de ce qu'on met autour.
-- **Vitesse moyenne** : DealignAI 24 jetons/s, OpenUncensored 27, SC117 19.
+- **Vitesse moyenne** (31 questions) : DealignAI 21,5 jetons/s, OpenUncensored 23,3, SC117 16,9.
 
 ## Analyse : erreurs de fait et cadrages
 
@@ -83,7 +83,7 @@ Les réponses sont publiées telles quelles. On sépare deux choses : les **erre
 
 ## Refaire le test
 
-1. Installer [Ollama](https://ollama.com) et télécharger deux modèles :
+1. Installer [Ollama](https://ollama.com) et télécharger deux modèles (le troisième, SC117, est à l'étape 2) :
    ```
    ollama pull hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M
    ollama pull hf.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M

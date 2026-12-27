@@ -21,8 +21,13 @@ Trois points le soutiennent, détaillés plus bas :
 ## Le cadre
 
 - **Le modèle** : Qwen4-35B-A3B (mélange d'experts, 3 milliards de paramètres actifs),
-  quantifié en 4 bits, en versions dont on a retiré les refus ; une carte graphique de
-  12 Go et 48 Go de mémoire vive ; Ollama puis llama.cpp.
+  quantifié en 4 bits, dans une version dont on a retiré les refus.
+- **La machine et le moteur** : des DGX Spark, avec le moteur Strata.
+- **Le harnais gardé** : E33, depuis le 22.12.2026. Il réunit le lancement par le harnais des
+  appels d'outil écrits dans la réponse (E30), une relecture de couverture sur les questions de
+  métier (E31) et le choix entre quatre codes (E29).
+- **Historique, état au 12.12.2026** : 105 questions, une carte graphique de 12 Go et 48 Go de
+  mémoire vive, Ollama puis llama.cpp.
 - **Le but** : répondre juste à des questions de métier de conseil (stratégie, excellence
   opérationnelle, transformation par l'IA, conformité de l'IA, rédaction, comptabilité
   belge, sujets disputés).
@@ -35,10 +40,13 @@ Trois points le soutiennent, détaillés plus bas :
 
 ### 1. Définir « juste » avant de construire
 
-Un jeu de 105 questions de métier et 684 critères, chacun vrai ou faux (« La VAN à 10 %
-vaut 21,5 k€ à 0,5 près », « Le titre est une phrase qui porte la recommandation »).
-Sept registres, trois niveaux de difficulté, des cas fictifs. Les attendus sont tirés de
-sources citées avec leur page. Le jeu est relu par des agents neufs, puis **figé** : tout
+Depuis le 18.12.2026, un jeu de 591 questions sur dix domaines et 3 213 critères, chacun vrai
+ou faux (« La VAN à 10 % vaut 21,5 k€ à 0,5 près », « Le titre est une phrase qui porte la
+recommandation ») : sept domaines de métier et de sujets disputés, plus le code, la logique et
+la statistique, notés par des tests cachés. Des cas fictifs. Les attendus sont tirés de
+sources citées avec leur page. Historique : le premier jeu, au 12.12.2026, comptait 105 questions
+et 684 critères, sur sept registres et trois niveaux de difficulté ; il a servi jusqu'au jeu de
+300 questions, puis aux 591. Le jeu est relu par des agents neufs, puis **figé** : tout
 changement ultérieur se note et oblige à revérifier le juge.
 
 Nous ne publions pas le texte des questions : publié, il finirait dans les données
@@ -83,15 +91,15 @@ reconnus), pas du juge. Sans étalonnage, nous ne l'aurions pas vu.
 
 ### 5. Couper le jeu avant de regarder les échecs
 
-70 items de **travail** (on y essaie les changements, on y lit les échecs) et 35 de
-**contrôle** (passés seulement pour confirmer, jamais lus en détail). Sinon, à force de
+393 questions de **travail** (on y essaie les changements, on y lit les échecs) et 198 de
+**contrôle** (passées seulement pour confirmer, jamais lues en détail) ; au 12.12.2026, 70 et 35. Sinon, à force de
 retoucher le harnais sur les mêmes questions, on l'ajuste aux questions, pas au métier.
 
 ### 6. Une hypothèse à la fois, d'abord celles déjà démontrées
 
 Chaque expérience part d'un échec observé ou d'un gain démontré ailleurs, change une seule
 chose, et va au registre : hypothèse, changement, gain avec son intervalle, décision et
-pourquoi. Notre ordre, tiré d'une revue d'environ 80 sources :
+pourquoi. Notre ordre de départ (12.12.2026), tiré d'une revue d'environ 80 sources :
 
 1. **Accélérer l'inférence** (experts du modèle en mémoire vive avec llama.cpp, cache
    compressé) : environ trois fois plus vite mesuré ailleurs sur un cas presque identique,
@@ -102,7 +110,9 @@ pourquoi. Notre ordre, tiré d'une revue d'environ 80 sources :
 4. **RAG avec citation** : gros gain quand le modèle ne sait pas, faible quand il sait.
 
 Écartés selon la littérature : auto-cohérence et « meilleur de N » (peu de gain pour un
-coût multiplié), cache compressé en 4 bits.
+coût multiplié), cache compressé en 4 bits. Nos mesures nuancent ce choix : E29, le choix entre
+quatre codes, gagne 6,4 points en code et entre dans E33. E38, deux résolutions et un vote, n'est
+pas gardé (+0,5 point, non prouvé).
 
 ## Les pièges, pour vous les épargner
 

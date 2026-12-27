@@ -4,23 +4,17 @@
  "total": 31509,
  "script": {
   "justes": 50,
-  "secondes": 0.007660300063434988
+  "secondes": 0.006284850067459047
  },
  "sonnet": {
   "justes": 50,
   "secondes_par_demande": 4.1188729763031,
   "secondes_total": 38.930108070373535,
   "jetons_ecrits": 20063,
-  "jetons_lus": null,
+  "jetons_lus": 100638,
   "heures_pour_tout": 6.814715417718888,
-  "dollars": [
-   0.344446,
-   0.38759080000000007
-  ],
-  "dollars_pour_tout": [
-   217.06298028,
-   244.25197034400006
-  ]
+  "dollars": 0.401906,
+  "dollars_pour_tout": 253.27312307999998
  },
  "qwen": {
   "justes": 47,

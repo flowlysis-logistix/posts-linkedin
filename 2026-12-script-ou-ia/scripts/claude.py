@@ -24,9 +24,11 @@ def un(x):
             time.sleep(5)
     return f'ÉCHEC {nom} {err}'
 T=Q.T   # -g2 et -g3 (stabilité) : ajoutés le 24.12.2026 ; sans graine, deux appels neufs de plus
-if '--un' in A: print(un(T[0])); sys.exit()
-t0=time.time()
-with F.ThreadPoolExecutor(6) as ex:
-    for k,r in enumerate(ex.map(un,T),1):
-        if k%25==0 or r.startswith('ÉCHEC'): print(k,'/',len(T),r,round(time.time()-t0),'s',flush=True)
-print('fini',len(list(O.glob('*-g1.json'))),len(list(O.glob('d-*.json'))),len(list(O.glob('*-theme.json'))),arret)
+def main():
+    if '--un' in A: print(un(T[0])); sys.exit()
+    t0=time.time()
+    with F.ThreadPoolExecutor(6) as ex:
+        for k,r in enumerate(ex.map(un,T),1):
+            if k%25==0 or r.startswith('ÉCHEC'): print(k,'/',len(T),r,round(time.time()-t0),'s',flush=True)
+    print('fini',len(list(O.glob('*-g1.json'))),len(list(O.glob('d-*.json'))),len(list(O.glob('*-theme.json'))),arret)
+if __name__=='__main__': main()

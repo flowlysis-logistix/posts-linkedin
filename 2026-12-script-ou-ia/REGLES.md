@@ -36,5 +36,6 @@ But : montrer quel outil convient à quel problème, script ou IA. Pas de compar
 - **Stabilité de Sonnet** (24.12.2026, 4 h 02, demande de Jonathan, écrit avant ces réponses) : mêmes 30 avis que le modèle local, deux
   appels neufs de plus par avis, même consigne. Le service en ligne ne permet pas de fixer la graine. Résultat publié quel qu'il soit.
 - **Mêmes 50 demandes pour les trois outils** (27.12.2026, demande de Jonathan, ajouté après les résultats) : le script reçoit les mêmes
-  lignes que les IA. Même critère : durée à 0,1 jour près et bonne ligne. Temps des IA relevés le 23.12.2026. Coût de Sonnet estimé au
-  tarif public ; ses jetons lus n'ont pas été enregistrés, ils sont estimés d'après ceux de Qwen4. `scripts/memes50.py`.
+  lignes que les IA. Même critère : durée à 0,1 jour près et bonne ligne. Temps des IA relevés le 23.12.2026. Coût de Sonnet au
+  tarif public, sans cache ; ses jetons lus, non enregistrés le 23.12, ont été relevés le 27.12 en renvoyant les 50 mêmes demandes
+  (50 justes sur 50 de nouveau). `scripts/memes50.py`, `scripts/jetons_sonnet.py`.

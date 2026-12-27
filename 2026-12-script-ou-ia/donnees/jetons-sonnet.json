@@ -1,0 +1,2002 @@
+[
+ {
+  "nom": "d-Application_403948083",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2464,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 377,
+   "output_tokens_details": {
+    "thinking_tokens": 177
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2464,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 377,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2464,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2464
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01363,
+  "reponse": "1. **Durée totale : 15,87 jours.** Du 04/07/2016 à 17:57:47 au 20/07/2016 à 14:55:45, il s'écoule 15 jours, 20 h 57 min et 58 s.\n2. **Plus longue attente : après la ligne 39** (`W_Call incomplete files [suspend]`, 14/07 à 14:03:03). L'événement suivant n'a lieu que le 20/07 à 07:06:07, soit environ 5,71 jours plus tard.\n\n```json\n{\"jours\": 15.87, \"ligne\": 39}\n```",
+  "secondes": 5.133555173873901
+ },
+ {
+  "nom": "d-Application_2100776308",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2174,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 454,
+   "output_tokens_details": {
+    "thinking_tokens": 229
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2174,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 454,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2174,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2174
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01324,
+  "reponse": "1. **Durée totale : 18,76 jours.** Le premier événement date du 27/02/2016 à 21:48:38 et le dernier du 17/03/2016 à 15:56:16, soit 18 jours, 18 h 07 min 38 s (2016 étant bissextile, le 29 février compte).\n\n2. **Plus longue attente : après la ligne 25.** Entre le 07/03 à 19:14:45 (`O_Sent`) et le 15/03 à 11:12:55 (`W_Call after offers [ate_abort]`), il s'écoule environ 7,67 jours.\n\n```json\n{\"jours\": 18.76, \"ligne\": 25}\n```",
+  "secondes": 5.6682374477386475
+ },
+ {
+  "nom": "d-Application_2017026508",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1878,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 420,
+   "output_tokens_details": {
+    "thinking_tokens": 215
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1878,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 420,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1878,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1878
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011716,
+  "reponse": "1. **Durée totale : 20,17 jours.** Du 12/07/2016 à 06:46:02 au 01/08/2016 à 10:56:29, il s'écoule 20 jours, 4 h 10 min 27 s.\n\n2. **Plus longue attente : après la ligne 24** (« W_Call after offers [suspend] », le 20/07 à 14:30:05). L'événement suivant n'arrive que le 26/07 à 12:13:34, soit 5 jours, 21 h 43 min 29 s plus tard.\n\n```json\n{\"jours\": 20.17, \"ligne\": 24}\n```",
+  "secondes": 5.260972499847412
+ },
+ {
+  "nom": "d-Application_397979327",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1329,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 316,
+   "output_tokens_details": {
+    "thinking_tokens": 122
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1329,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 316,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1329,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1329
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.00848,
+  "reponse": "1. **3,91 jours** séparent le premier événement (3 septembre à 12:43:03) du dernier (7 septembre à 10:28:01), soit 3 jours, 21 heures, 44 minutes et 58 secondes.\n2. **La plus longue attente suit la ligne 6** (A_Concept, 3 septembre à 12:44:23). L'événement suivant n'a lieu que le 7 septembre à 10:05:43, soit environ 3 jours et 21 heures plus tard.\n\n```json\n{\"jours\": 3.91, \"ligne\": 6}\n```",
+  "secondes": 4.858244895935059
+ },
+ {
+  "nom": "d-Application_1138536788",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1875,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 380,
+   "output_tokens_details": {
+    "thinking_tokens": 172
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1875,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 380,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1875,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1875
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011304,
+  "reponse": "1. **11,01 jours** séparent le premier événement (06/02/2016 à 11:11:25) du dernier (17/02/2016 à 11:28:56), soit 11 jours, 17 minutes et 31 secondes.\n\n2. La plus longue attente suit la **ligne 22** (W_Call after offers [suspend]). Elle dure 4 jours, 1 h 50 min 51 s, jusqu'à la ligne 23. La deuxième plus longue, après la ligne 28, dure 4 jours, 22 min 59 s.\n\n```json\n{\"jours\": 11.01, \"ligne\": 22}\n```",
+  "secondes": 5.230660676956177
+ },
+ {
+  "nom": "d-Application_2115118684",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1600,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 344,
+   "output_tokens_details": {
+    "thinking_tokens": 160
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1600,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 344,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1600,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1600
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009844,
+  "reponse": "1. **Durée totale : 8,07 jours.** Du 29/02/2016 à 11:25:06 au 08/03/2016 à 13:10:49, il y a 8 jours, 1 h 45 min 43 s (2016 étant bissextile).\n2. **Plus longue attente : après la ligne 17** (W_Call after offers [suspend]). Il s'écoule 4 jours, 1 h 18 min 28 s avant la reprise à la ligne 18.\n\n```json\n{\"jours\": 8.07, \"ligne\": 17}\n```",
+  "secondes": 4.856201648712158
+ },
+ {
+  "nom": "d-Application_536638211",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2152,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 399,
+   "output_tokens_details": {
+    "thinking_tokens": 171
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2152,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 399,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2152,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2152
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.012601999999999999,
+  "reponse": "1. **Durée totale : 26,13 jours.** Le premier événement date du 2016-10-07 à 08:05:41 et le dernier du 2016-11-02 à 11:10:24, soit 26 jours, 3 h 04 min 43 s.\n2. **Plus longue attente : après la ligne 14.** Il s'écoule environ 8,11 jours entre la suspension du 2016-10-12 à 09:44:49 et la création de l'offre du 2016-10-20 à 12:22:19. La deuxième plus longue attente, après la ligne 24, dure environ 6,80 jours.\n\n```json\n{\"jours\": 26.13, \"ligne\": 14}\n```",
+  "secondes": 4.143210411071777
+ },
+ {
+  "nom": "d-Application_64841446",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1433,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 333,
+   "output_tokens_details": {
+    "thinking_tokens": 136
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1433,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 333,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1433,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1433
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009066000000000001,
+  "reponse": "1. **9,11 jours** séparent le premier événement (25 juin 2016, 12:55:37) du dernier (4 juillet 2016, 15:30:50), soit 9 jours, 2 h 35 min 13 s.\n\n2. La plus longue attente se trouve **après la ligne 17** (« W_Call after offers [suspend] », 28 juin à 10:22:10). L'événement suivant n'arrive que le 4 juillet à 14:24:27, soit environ 6,17 jours plus tard.\n\n```json\n{\"jours\": 9.11, \"ligne\": 17}\n```",
+  "secondes": 3.6387321949005127
+ },
+ {
+  "nom": "d-Application_1210334643",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2919,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 417,
+   "output_tokens_details": {
+    "thinking_tokens": 246
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2919,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 417,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2919,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2919
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01585,
+  "reponse": "1. **30,73 jours** séparent le premier événement (21/06/2016 à 16:31:21) du dernier (22/07/2016 à 10:00:54).\n2. **La plus longue attente suit la ligne 30** (`W_Validate application [suspend]`, 30/06 à 09:55:26). L'événement suivant n'arrive que le 07/07 à 05:10:02, soit environ 6,80 jours plus tard.\n\n```json\n{\"jours\": 30.73, \"ligne\": 30}\n```",
+  "secondes": 4.45336389541626
+ },
+ {
+  "nom": "d-Application_1206316951",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1994,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 354,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1994,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 354,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1994,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1994
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01152,
+  "reponse": "1. **Durée totale :** du 8 juillet à 09:27:22 au 25 juillet à 15:12:35, il s'écoule 17 jours, 5 h 45 min 13 s, soit **17,24 jours**.\n\n2. **Plus longue attente :** elle se situe **après la ligne 18** (W_Call after offers [suspend], 14 juillet à 14:30:14). L'événement suivant n'arrive que le 20 juillet à 11:14:10, soit environ 5,86 jours plus tard.\n\n```json\n{\"jours\": 17.24, \"ligne\": 18}\n```",
+  "secondes": 3.9750094413757324
+ },
+ {
+  "nom": "d-Application_1237030546",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2018,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 383,
+   "output_tokens_details": {
+    "thinking_tokens": 184
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2018,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 383,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2018,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2018
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011906,
+  "reponse": "1. **Durée totale : 14,28 jours.** Du 2016-08-18 05:11:18 au 2016-09-01 12:00:41, il s'écoule 14 jours, 6 h 49 min 23 s.\n\n2. **Plus longue attente : après la ligne 30** (`W_Validate application [suspend]`, 2016-08-25 11:41:11). L'événement suivant n'arrive que le 2016-09-01 à 06:48:16, soit environ 6 jours et 19 heures plus tard.\n\n```json\n{\"jours\": 14.28, \"ligne\": 30}\n```",
+  "secondes": 4.164252996444702
+ },
+ {
+  "nom": "d-Application_1331678337",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1707,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 421,
+   "output_tokens_details": {
+    "thinking_tokens": 189
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1707,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 421,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1707,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1707
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011042,
+  "reponse": "1. **17,56 jours** séparent le premier événement (24/10/2016 à 20:16:07) du dernier (11/11/2016 à 09:41:25), soit 17 jours, 13 h 25 min 18 s. Le calcul prend les horodatages tels quels, sans correction pour un éventuel changement d'heure.\n\n2. La plus longue attente se trouve **après la ligne 20** (`W_Call after offers [suspend]`, 29/10 à 11:05:59). L'événement suivant n'a lieu que le 08/11 à 12:55:20, soit environ 10,08 jours plus tard.\n\n```json\n{\"jours\": 17.56, \"ligne\": 20}\n```",
+  "secondes": 4.344477891921997
+ },
+ {
+  "nom": "d-Application_2108739778",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1433,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 348,
+   "output_tokens_details": {
+    "thinking_tokens": 148
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1433,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 348,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1433,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1433
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009216,
+  "reponse": "1. **32,72 jours** séparent le premier événement (17/05/2016 à 12:50:31) du dernier (19/06/2016 à 06:00:28), soit 32 jours, 17 h 9 min 57 s.\n\n2. La plus longue attente suit la **ligne 19** (`W_Call after offers [suspend]`, 23/05 à 12:24:07). L'événement suivant, l'annulation, n'arrive que le 19/06 à 06:00:28, soit environ 26,73 jours plus tard.\n\n```json\n{\"jours\": 32.72, \"ligne\": 19}\n```",
+  "secondes": 3.747096538543701
+ },
+ {
+  "nom": "d-Application_371444171",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3736,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 402,
+   "output_tokens_details": {
+    "thinking_tokens": 203
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3736,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 402,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 3736,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3736
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.018968,
+  "reponse": "1. **14,01 jours** séparent le premier événement (11/01/2016 à 14:05:20) du dernier (25/01/2016 à 14:23:49), soit 14 jours, 18 minutes et 29 secondes.\n\n2. La plus longue attente suit la **ligne 24** (`W_Call after offers [suspend]`, 15/01 à 09:23:43). L'événement suivant n'arrive que le 19/01 à 10:03:32, soit environ 4 jours et 40 minutes plus tard.\n\n```json\n{\"jours\": 14.01, \"ligne\": 24}\n```",
+  "secondes": 4.143091917037964
+ },
+ {
+  "nom": "d-Application_1545521329",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2393,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 367,
+   "output_tokens_details": {
+    "thinking_tokens": 174
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2393,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 367,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2393,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2393
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.013246,
+  "reponse": "1. **Durée totale : 20,00 jours.** Du 2016-07-01 10:57:04 au 2016-07-21 10:57:08, il s'écoule 20 jours et 4 secondes.\n2. **Plus longue attente : après la ligne 18** (W_Call after offers [suspend], 2016-07-05 07:46:53). L'événement suivant n'arrive que le 2016-07-11 à 18:22:01, soit environ 6 jours et 10 h 35 plus tard.\n\n```json\n{\"jours\": 20.00, \"ligne\": 18}\n```",
+  "secondes": 4.2252161502838135
+ },
+ {
+  "nom": "d-Application_2028590322",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1513,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 360,
+   "output_tokens_details": {
+    "thinking_tokens": 163
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1513,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 360,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1513,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1513
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009656000000000001,
+  "reponse": "1. **Durée totale : 30,89 jours.** Du 31/10/2016 à 09:39:55 au 01/12/2016 à 07:00:09, il y a 31 jours moins 2 h 39 min 46 s.\n2. **Plus longue attente : après la ligne 21** (W_Call after offers [suspend], 04/11/2016 à 11:31:38). L'événement suivant n'arrive que le 01/12/2016 à 07:00:09, soit environ 26,81 jours plus tard.\n\n```json\n{\"jours\": 30.89, \"ligne\": 21}\n```",
+  "secondes": 3.8703160285949707
+ },
+ {
+  "nom": "d-Application_1056882365",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2586,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "thinking_tokens": 208
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2586,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 433,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2586,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2586
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.014678,
+  "reponse": "1. **Durée totale : 12,09 jours.** Du 25/05/2016 à 12:46:41 au 06/06/2016 à 14:51:33, il s'écoule 12 jours, 2 h 4 min 52 s.\n\n2. **Plus longue attente : après la ligne 35** (`O_Sent (online only)`, le 31/05 à 17:15:30). L'événement suivant a lieu le 06/06 à 09:15:21, soit environ 5,67 jours plus tard. La deuxième plus longue attente, après la ligne 17, est d'environ 4,81 jours.\n\n```json\n{\"jours\": 12.09, \"ligne\": 35}\n```",
+  "secondes": 4.495734691619873
+ },
+ {
+  "nom": "d-Application_487063221",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1931,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 512,
+   "output_tokens_details": {
+    "thinking_tokens": 265
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1931,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 512,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1931,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1931
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.012847999999999998,
+  "reponse": "**1. Durée totale : 12,78 jours**\n\nDu 17/03/2016 à 18:47:57 au 30/03/2016 à 13:33:48, il s'écoule 13 jours moins 5 h 14 min 09 s, soit 12,78 jours calendaires. Le calcul prend les horodatages tels quels, sans correction de changement d'heure.\n\n**2. Plus longue attente : après la ligne 24**\n\nLa ligne 24 (W_Validate application [suspend], 24/03 à 09:09:57) précède la ligne 25 (29/03 à 08:54:36). L'attente est de 4 jours 23 h 44 min 39 s.\n\n```json\n{\"jours\": 12.78, \"ligne\": 24}\n```",
+  "secondes": 5.035499095916748
+ },
+ {
+  "nom": "d-Application_1685403223",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1479,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "thinking_tokens": 159
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1479,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 353,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1479,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1479
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.00945,
+  "reponse": "1. **Durée totale : 13,96 jours.** Du 12/01/2016 à 16:17:01 au 26/01/2016 à 15:16:59, il s'écoule 14 jours moins 1 h 00 min 02 s.\n\n2. **Plus longue attente : après la ligne 15** (W_Call after offers [suspend], 16/01 à 14:06:46). L'événement suivant n'arrive que le 26/01 à 09:54:41, soit environ 9,83 jours plus tard.\n\n```json\n{\"jours\": 13.96, \"ligne\": 15}\n```",
+  "secondes": 3.8309154510498047
+ },
+ {
+  "nom": "d-Application_109466285",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1911,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 365,
+   "output_tokens_details": {
+    "thinking_tokens": 157
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1911,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 365,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1911,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1911
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011297999999999999,
+  "reponse": "1. **Durée totale : 25,22 jours.** Du 22/02/2016 à 10:13:23 au 18/03/2016 à 15:28:44, il s'écoule 25 jours, 5 h 15 min 21 s (2016 est bissextile, le 29 février compte).\n\n2. **Plus longue attente : après la ligne 19** (W_Call after offers [suspend], 26/02 à 09:13:58). L'événement suivant n'arrive que le 16/03 à 08:45:40, soit près de 19 jours plus tard.\n\n```json\n{\"jours\": 25.22, \"ligne\": 19}\n```",
+  "secondes": 3.7322049140930176
+ },
+ {
+  "nom": "d-Application_362425705",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3288,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 369,
+   "output_tokens_details": {
+    "thinking_tokens": 199
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3288,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 369,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 3288,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3288
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.016846,
+  "reponse": "1. **Durée totale : 41,70 jours.** Elle va du 14/06/2016 à 17:36:34 au 26/07/2016 à 10:23:37, soit 41 jours, 16 h 47 min et 3 s.\n2. **Plus longue attente : après la ligne 60.** Du 30/06 à 07:16:26 au 11/07 à 07:35:43, il s'écoule environ 11,01 jours.\n\n```json\n{\"jours\": 41.70, \"ligne\": 60}\n```",
+  "secondes": 4.123962640762329
+ },
+ {
+  "nom": "d-Application_1600020197",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2849,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 493,
+   "output_tokens_details": {
+    "thinking_tokens": 250
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2849,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 493,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2849,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2849
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.016329999999999997,
+  "reponse": "1. **Durée totale : 35,90 jours.** Du 16/11/2016 à 09:38:00 au 22/12/2016 à 07:18:41, il s'écoule 35 jours, 21 h, 40 min et 41 s.\n\n2. **Plus longue attente : après la ligne 17.** L'étape « W_Call after offers [suspend] » du 21/11 à 13:23:29 n'est suivie de l'événement suivant que le 29/11 à 09:33:16, soit environ 7 jours et 20 heures plus tard. La deuxième plus longue attente suit la ligne 57 (environ 7 jours et 6 heures).\n\n```json\n{\"jours\": 35.90, \"ligne\": 17}\n```",
+  "secondes": 4.424820899963379
+ },
+ {
+  "nom": "d-Application_2017246170",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1860,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 360,
+   "output_tokens_details": {
+    "thinking_tokens": 175
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1860,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 360,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1860,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1860
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011044000000000002,
+  "reponse": "1. **13,33 jours** séparent le premier événement (03/02/2016 à 10:23:01) du dernier (16/02/2016 à 18:12:27), soit 13 jours, 7 h 49 min et 26 s.\n\n2. La plus longue attente se trouve **après la ligne 13** (`W_Call after offers [suspend]`). Elle va du 03/02 à 11:29:44 au 10/02 à 08:37:18, soit environ 6,88 jours.\n\n```json\n{\"jours\": 13.33, \"ligne\": 13}\n```",
+  "secondes": 4.006306886672974
+ },
+ {
+  "nom": "d-Application_1081819343",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2002,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 357,
+   "output_tokens_details": {
+    "thinking_tokens": 164
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2002,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 357,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2002,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2002
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011582,
+  "reponse": "1. **27,28 jours** séparent le premier événement (06/07/2016 06:45:26) du dernier (02/08/2016 13:24:01), soit 27 jours, 6 h 38 min 35 s.\n\n2. La plus longue attente se situe **après la ligne 33** (`W_Call after offers [suspend]`, 12/07/2016 12:29:01). L'événement suivant n'arrive que le 27/07/2016 à 12:00:52, soit près de 15 jours plus tard.\n\n```json\n{\"jours\": 27.28, \"ligne\": 33}\n```",
+  "secondes": 3.8509154319763184
+ },
+ {
+  "nom": "d-Application_1153607864",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1312,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 331,
+   "output_tokens_details": {
+    "thinking_tokens": 138
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1312,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 331,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1312,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1312
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.008562,
+  "reponse": "1. **30,75 jours** séparent le premier événement (9 août 2016 à 12:07:28) du dernier (9 septembre 2016 à 06:00:30), soit 30 jours, 17 h 53 min 02 s.\n2. La plus longue attente se trouve **après la ligne 15** (W_Call after offers [suspend], 13 août à 10:25:52). L'événement suivant n'arrive que le 9 septembre à 06:00:30, environ 26,8 jours plus tard.\n\n```json\n{\"jours\": 30.75, \"ligne\": 15}\n```",
+  "secondes": 3.7273707389831543
+ },
+ {
+  "nom": "d-Application_76750077",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1794,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 417,
+   "output_tokens_details": {
+    "thinking_tokens": 213
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1794,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 417,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1794,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1794
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011349999999999999,
+  "reponse": "1. **12,89 jours** séparent le premier événement (21/09/2016 à 12:33:34) du dernier (04/10/2016 à 09:53:27), soit 12 jours, 21 heures, 19 minutes et 53 secondes.\n\n2. La plus longue attente se situe **après la ligne 23** (`W_Validate application [suspend]`). Elle dure 4 jours, 17 heures, 24 minutes et 59 secondes, du 29/09 à 13:01:23 au 04/10 à 06:26:22.\n\n```json\n{\"jours\": 12.89, \"ligne\": 23}\n```",
+  "secondes": 4.2857842445373535
+ },
+ {
+  "nom": "d-Application_1984100244",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2468,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 492,
+   "output_tokens_details": {
+    "thinking_tokens": 266
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2468,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 492,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2468,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2468
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.014796,
+  "reponse": "1. **Durée totale : 15,62 jours.** Du 11/01/2016 à 19:45:34 au 27/01/2016 à 10:40:07, il s'écoule 15 jours, 14 h 54 min 33 s.\n\n2. **Plus longue attente : après la ligne 20** (`W_Call after offers [suspend]`, 13/01 à 08:23:10). La reprise n'a lieu que le 18/01 à 07:59:41, soit environ 4,98 jours plus tard. La deuxième plus longue attente suit la ligne 43, avec environ 4,83 jours.\n\n```json\n{\"jours\": 15.62, \"ligne\": 20}\n```",
+  "secondes": 4.75025486946106
+ },
+ {
+  "nom": "d-Application_967948352",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2022,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 446,
+   "output_tokens_details": {
+    "thinking_tokens": 248
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2022,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 446,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2022,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2022
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.012552,
+  "reponse": "1. **Durée totale : 12,13 jours.** Du 06/07/2016 à 05:36:07 au 18/07/2016 à 08:50:26, il s'écoule 12 jours, 3 h, 14 min et 19 s.\n\n2. **Plus longue attente : après la ligne 17** (`W_Call after offers [suspend]`). Du 08/07 à 13:38:17 au 12/07 à 12:21:53, il s'écoule 3 jours, 22 h, 43 min et 36 s.\n\n```json\n{\"jours\": 12.13, \"ligne\": 17}\n```",
+  "secondes": 4.3165442943573
+ },
+ {
+  "nom": "d-Application_932158358",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3038,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 441,
+   "output_tokens_details": {
+    "thinking_tokens": 239
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3038,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 441,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 3038,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3038
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.016565999999999997,
+  "reponse": "1. **Durée totale : 75,03 jours.** Du 7 septembre 2016 à 12:03:02 au 21 novembre 2016 à 12:43:18, il s'écoule 75 jours, 40 minutes et 16 secondes.\n\n2. **Plus longue attente : après la ligne 52.** La demande est suspendue (« W_Call incomplete files ») le 10 octobre à 14:06:59 et ne reprend que le 7 novembre à 13:42:19, soit près de 28 jours plus tard.\n\n```json\n{\"jours\": 75.03, \"ligne\": 52}\n```",
+  "secondes": 4.488070487976074
+ },
+ {
+  "nom": "d-Application_2040998557",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2529,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "thinking_tokens": 164
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2529,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 353,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2529,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2529
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01365,
+  "reponse": "1. **20,67 jours** séparent le premier événement (02/05/2016 17:35:03) du dernier (23/05/2016 09:36:11), soit 20 jours, 16 h 01 min 08 s.\n2. La plus longue attente suit la **ligne 53** (`W_Call incomplete files [suspend]`, 13/05 à 10:31:30). La reprise n'a lieu que le 23/05 à 08:51:03, soit environ 9,93 jours plus tard.\n\n```json\n{\"jours\": 20.67, \"ligne\": 53}\n```",
+  "secondes": 3.8883635997772217
+ },
+ {
+  "nom": "d-Application_804201870",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1809,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 410,
+   "output_tokens_details": {
+    "thinking_tokens": 219
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1809,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 410,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1809,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1809
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01134,
+  "reponse": "1. **11,94 jours** séparent le premier événement (15/07/2016 à 10:36:20) du dernier (27/07/2016 à 09:04:04), soit 11 jours, 22 h 27 min 44 s.\n\n2. La plus longue attente suit la **ligne 32** (W_Validate application [suspend]). Il s'écoule environ 5,03 jours, du 22/07 à 08:14:41 au 27/07 à 09:04:04, avant le refus (A_Denied).\n\n```json\n{\"jours\": 11.94, \"ligne\": 32}\n```",
+  "secondes": 4.226352214813232
+ },
+ {
+  "nom": "d-Application_2033874050",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1370,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 388,
+   "output_tokens_details": {
+    "thinking_tokens": 170
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1370,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 388,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1370,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1370
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009363999999999999,
+  "reponse": "1. **Durée totale : 4,30 jours.** Du 03/12/2016 à 10:41:47 au 07/12/2016 à 18:00:53, il s'écoule 4 jours, 7 h 19 min et 6 s.\n\n2. **Plus longue attente : après la ligne 17** (`W_Call after offers [suspend]`). Il s'écoule 2 jours, 4 h 25 min et 3 s avant la ligne 18. La deuxième plus longue attente suit la ligne 6, avec 2 jours, 2 h 32 min et 39 s.\n\n```json\n{\"jours\": 4.30, \"ligne\": 17}\n```",
+  "secondes": 4.026152610778809
+ },
+ {
+  "nom": "d-Application_2068499313",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1460,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 330,
+   "output_tokens_details": {
+    "thinking_tokens": 148
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1460,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 330,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1460,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1460
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009144,
+  "reponse": "1. **31,54 jours** séparent le premier événement (20/01/2016 à 18:01:48) du dernier (21/02/2016 à 07:00:59), soit 31 jours, 12 h 59 min et 11 s.\n2. La plus longue attente suit la **ligne 20** (`W_Call after offers [suspend]`, 25/01 à 09:32:53). Environ 26,89 jours s'écoulent avant l'annulation de la ligne 21.\n\n```json\n{\"jours\": 31.54, \"ligne\": 20}\n```",
+  "secondes": 3.7888553142547607
+ },
+ {
+  "nom": "d-Application_10661478",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1953,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "thinking_tokens": 184
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1953,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 376,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1953,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1953
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011576,
+  "reponse": "1. **11,55 jours** séparent le premier événement (25/09/2016 07:21:03) du dernier (06/10/2016 20:33:06), soit 11 jours, 13 h 12 min 03 s.\n\n2. La plus longue attente suit la **ligne 18** (W_Call after offers [suspend], 27/09 à 17:51:48). L'événement suivant n'arrive que le 01/10 à 14:23:06, soit après 3 jours, 20 h 31 min 18 s.\n\n```json\n{\"jours\": 11.55, \"ligne\": 18}\n```",
+  "secondes": 3.954592704772949
+ },
+ {
+  "nom": "d-Application_333855099",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1674,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "thinking_tokens": 158
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1674,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 353,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1674,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1674
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01023,
+  "reponse": "1. **Durée totale : 9,10 jours.** Du 15/06/2016 à 10:16:38 au 24/06/2016 à 12:41:22, il s'écoule 9 jours, 2 h 24 min et 44 s.\n\n2. **Plus longue attente : après la ligne 15** (W_Call after offers [suspend], le 15/06 à 18:26:00). L'événement suivant n'arrive que le 20/06 à 17:52:12, soit environ 4,98 jours plus tard.\n\n```json\n{\"jours\": 9.10, \"ligne\": 15}\n```",
+  "secondes": 4.1581504344940186
+ },
+ {
+  "nom": "d-Application_1579912928",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1419,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 337,
+   "output_tokens_details": {
+    "thinking_tokens": 134
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1419,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 337,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1419,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1419
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009049999999999999,
+  "reponse": "1. **12,75 jours.** Du 20/09/2016 à 13:36:07 au 03/10/2016 à 07:35:34, il s'écoule 12 jours, 17 h 59 min 27 s, soit environ 12,7496 jours.\n2. **Après la ligne 19** (W_Validate application [suspend]). L'attente jusqu'à la ligne 20 est de 9 jours, 17 h 45 min 31 s. La deuxième plus longue, après la ligne 13, est d'environ 3 jours.\n\n```json\n{\"jours\": 12.75, \"ligne\": 19}\n```",
+  "secondes": 3.8331708908081055
+ },
+ {
+  "nom": "d-Application_1689074281",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2507,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 544,
+   "output_tokens_details": {
+    "thinking_tokens": 303
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2507,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 544,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2507,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2507
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.015472,
+  "reponse": "1. **18,91 jours** séparent le premier événement (15/10/2016 à 14:21:58) du dernier (03/11/2016 à 12:05:52), soit 18 jours, 21 h 43 min 54 s. Le calcul prend les horodatages tels quels, sans ajustement pour un éventuel changement d'heure.\n\n2. La plus longue attente suit la **ligne 31** (`W_Call incomplete files [suspend]`, 25/10 à 10:24:34). L'événement suivant n'arrive que le 31/10 à 08:48:56, soit 5 jours, 22 h 24 min 22 s plus tard.\n\n```json\n{\"jours\": 18.91, \"ligne\": 31}\n```",
+  "secondes": 4.816588640213013
+ },
+ {
+  "nom": "d-Application_575931876",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1948,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 370,
+   "output_tokens_details": {
+    "thinking_tokens": 175
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1948,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 370,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1948,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1948
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011496000000000001,
+  "reponse": "1. **13,90 jours** séparent le premier événement (08/12/2016 à 09:55:54) du dernier (22/12/2016 à 07:27:01), soit 13 jours, 21 h 31 min 7 s.\n\n2. La plus longue attente se trouve **après la ligne 36** (W_Call incomplete files [suspend], 15/12 à 13:32:10). L'événement suivant n'arrive que le 22/12 à 07:27:01, soit environ 6,75 jours plus tard.\n\n```json\n{\"jours\": 13.90, \"ligne\": 36}\n```",
+  "secondes": 4.026275873184204
+ },
+ {
+  "nom": "d-Application_1150025480",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1795,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 356,
+   "output_tokens_details": {
+    "thinking_tokens": 164
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1795,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 356,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1795,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1795
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.010744,
+  "reponse": "1. **Durée totale : 9,03 jours.** Du 3 mai 2016 à 13:15:43 au 12 mai 2016 à 13:52:53, il s'écoule 9 jours, 37 minutes et 10 secondes.\n\n2. **Plus longue attente : après la ligne 19.** La suspension de « W_Call after offers » le 4 mai à 09:33:29 n'est suivie de la reprise que le 9 mai à 09:35:56, soit environ 5 jours.\n\n```json\n{\"jours\": 9.03, \"ligne\": 19}\n```",
+  "secondes": 3.956190824508667
+ },
+ {
+  "nom": "d-Application_501356691",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1374,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 375,
+   "output_tokens_details": {
+    "thinking_tokens": 181
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1374,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 375,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1374,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1374
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.00925,
+  "reponse": "1. **Durée totale : 3,87 jours.** Du 2016-07-07 15:41:22 au 2016-07-11 12:40:22, il s'écoule 92 h 59 min, soit 334 740 secondes.\n2. **Plus longue attente : après la ligne 6** (A_Concept). L'événement suivant (ligne 7) survient 2 jours 19 h 53 min 11 s plus tard. La deuxième plus longue, après la ligne 17, est d'environ 22 h.\n\n```json\n{\"jours\": 3.87, \"ligne\": 6}\n```",
+  "secondes": 4.42941427230835
+ },
+ {
+  "nom": "d-Application_539317775",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1600,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 435,
+   "output_tokens_details": {
+    "thinking_tokens": 239
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1600,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 435,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1600,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1600
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.010754,
+  "reponse": "1. **Durée totale :** du 15/08 à 19:17:21 au 24/08 à 15:00:40, il s'écoule 8 jours, 19 h 43 min 19 s, soit **8,82 jours**.\n2. **Plus longue attente :** elle suit la **ligne 17** (« W_Call after offers [suspend] », 17/08 à 16:48:49). L'événement suivant n'arrive que le 22/08 à 17:26:21, soit environ 5,03 jours plus tard.\n\n```json\n{\"jours\": 8.82, \"ligne\": 17}\n```",
+  "secondes": 4.592457294464111
+ },
+ {
+  "nom": "d-Application_1355385561",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1575,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 335,
+   "output_tokens_details": {
+    "thinking_tokens": 145
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1575,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 335,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1575,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1575
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.009654,
+  "reponse": "1. **32,51 jours** séparent le premier événement (11/04/2016 17:59:02) du dernier (14/05/2016 06:16:43), soit 32 jours, 12 h 17 min 41 s.\n2. La plus longue attente se trouve **après la ligne 23** (W_Call after offers [suspend], 18/04/2016 08:02:33). Il s'écoule près de 26 jours avant l'annulation de la ligne 24 (14/05/2016 06:16:42).\n\n```json\n{\"jours\": 32.51, \"ligne\": 23}\n```",
+  "secondes": 3.980663537979126
+ },
+ {
+  "nom": "d-Application_1499191765",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1632,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 380,
+   "output_tokens_details": {
+    "thinking_tokens": 160
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1632,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 380,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1632,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1632
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.010332000000000001,
+  "reponse": "1. **Durée totale : 60,09 jours.** Du 28/04/2016 à 20:04:59 au 27/06/2016 à 22:18:09, il s'écoule 60 jours, 2 h 13 min et 10 s.\n\n2. **Plus longue attente : après la ligne 25** (O_Sent, le 28/05 à 09:56:33). L'événement suivant n'arrive que le 27/06 à 22:18:09, soit environ 30,5 jours plus tard. La deuxième plus longue attente, après la ligne 22, est d'environ 25 jours.\n\n```json\n{\"jours\": 60.09, \"ligne\": 25}\n```",
+  "secondes": 4.577681303024292
+ },
+ {
+  "nom": "d-Application_434445330",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1861,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "thinking_tokens": 159
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1861,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 358,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1861,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1861
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011028,
+  "reponse": "1. **26,60 jours** séparent le premier événement (3 décembre 2016 à 17:20:05) du dernier (30 décembre 2016 à 07:40:45), soit 26 jours, 14 h 20 min 40 s.\n2. La plus longue attente suit la **ligne 21** (`W_Call after offers [suspend]`, 5 décembre à 18:00:47). L'événement suivant n'arrive que le 27 décembre à 11:22:58, soit environ 21,72 jours plus tard.\n\n```json\n{\"jours\": 26.60, \"ligne\": 21}\n```",
+  "secondes": 4.4552001953125
+ },
+ {
+  "nom": "d-Application_184706424",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2936,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 335,
+   "output_tokens_details": {
+    "thinking_tokens": 140
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2936,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 335,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2936,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2936
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.015098,
+  "reponse": "1. **Durée totale : 28,20 jours.** Du 12/09/2016 à 09:33:14 au 10/10/2016 à 14:17:32, il s'écoule 28 jours, 4 h 44 min et 18 s.\n2. **Plus longue attente : après la ligne 24** (`W_Call after offers [suspend]`, le 19/09 à 06:56:25). L'événement suivant arrive le 28/09 à 13:25:49, soit environ 9,27 jours plus tard.\n\n```json\n{\"jours\": 28.20, \"ligne\": 24}\n```",
+  "secondes": 4.203263521194458
+ },
+ {
+  "nom": "d-Application_1616344944",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1985,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 396,
+   "output_tokens_details": {
+    "thinking_tokens": 190
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1985,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 396,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1985,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1985
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011903999999999998,
+  "reponse": "1. **Durée totale : 9,71 jours.** Du 2016-03-01 à 19:24:07 au 2016-03-11 à 12:30:35, il s'écoule 9 jours, 17 h 06 min 28 s.\n\n2. **Plus longue attente : après la ligne 21** (`W_Call after offers [suspend]`, le 05/03 à 15:17:49). L'événement suivant n'arrive que le 10/03 à 08:57:59, soit 4 jours, 17 h 40 min 10 s plus tard.\n\n```json\n{\"jours\": 9.71, \"ligne\": 21}\n```",
+  "secondes": 5.143024921417236
+ },
+ {
+  "nom": "d-Application_995097324",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1427,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 321,
+   "output_tokens_details": {
+    "thinking_tokens": 131
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1427,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 321,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1427,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1427
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.008922000000000001,
+  "reponse": "1. **31,80 jours** séparent le premier événement (11/04/2016 à 10:52:47) du dernier (13/05/2016 à 06:00:52), soit 31 jours, 19 h 08 min 05 s.\n2. La plus longue attente se trouve **après la ligne 19** (W_Call after offers [suspend], 16/04 à 09:23:16). Il s'écoule près de 27 jours avant l'annulation de la demande, le 13/05 à 06:00:52.\n\n```json\n{\"jours\": 31.80, \"ligne\": 19}\n```",
+  "secondes": 4.522122859954834
+ },
+ {
+  "nom": "d-Application_2033457619",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2124,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 415,
+   "output_tokens_details": {
+    "thinking_tokens": 207
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2124,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 415,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2124,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2124
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.01265,
+  "reponse": "1. **8,89 jours** séparent le premier événement (26/01/2016 à 14:06:10) du dernier (04/02/2016 à 11:32:15), soit 768 365 secondes.\n\n2. La plus longue attente suit la **ligne 23** (`W_Validate application [suspend]`, 29/01 à 09:03:37). L'événement suivant n'arrive que le 02/02 à 08:11:31, soit environ 3 jours et 23 heures plus tard. Cette période inclut un week-end (30 et 31 janvier).\n\n```json\n{\"jours\": 8.89, \"ligne\": 23}\n```",
+  "secondes": 4.662779092788696
+ },
+ {
+  "nom": "d-Application_1045362302",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2515,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 524,
+   "output_tokens_details": {
+    "thinking_tokens": 271
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2515,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 524,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2515,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2515
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.015304,
+  "reponse": "1. **Durée totale : 15,92 jours.** Du 9 février 2016 à 11:25:52 au 25 février 2016 à 09:28:11, il s'écoule 16 jours moins 1 h 57 min 41 s, soit environ 15,918 jours.\n\n2. **Plus longue attente : après la ligne 25** (`W_Validate application [suspend]`, 18 février à 09:00:27). L'événement suivant n'a lieu que le 22 février à 14:09:33, soit 4 jours, 5 h 9 min et 6 s plus tard. La deuxième plus longue attente suit la ligne 17 (environ 4 jours et 52 minutes).\n\n```json\n{\"jours\": 15.92, \"ligne\": 25}\n```",
+  "secondes": 4.9478089809417725
+ },
+ {
+  "nom": "d-Application_1197789168",
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1887,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 366,
+   "output_tokens_details": {
+    "thinking_tokens": 160
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1887,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 366,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1887,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1887
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cout": 0.011212,
+  "reponse": "1. **Durée totale : 23,03 jours.** Du 13/12/2016 à 09:27:34 au 05/01/2017 à 10:12:07, il s'écoule 23 jours, 44 minutes et 33 secondes.\n\n2. **Plus longue attente : après la ligne 18** (`W_Complete application [suspend]`, 13/12 à 09:42:29). L'événement suivant, `A_Accepted`, n'arrive que le 27/12 à 11:37:56, soit environ 14,08 jours plus tard.\n\n```json\n{\"jours\": 23.03, \"ligne\": 18}\n```",
+  "secondes": 3.7553420066833496
+ }
+]

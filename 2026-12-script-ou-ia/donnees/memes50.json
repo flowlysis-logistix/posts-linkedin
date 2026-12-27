@@ -1,0 +1,33 @@
+{
+ "demandes": 50,
+ "evenements": 2090,
+ "total": 31509,
+ "script": {
+  "justes": 50,
+  "secondes": 0.007660300063434988
+ },
+ "sonnet": {
+  "justes": 50,
+  "secondes_par_demande": 4.1188729763031,
+  "secondes_total": 38.930108070373535,
+  "jetons_ecrits": 20063,
+  "jetons_lus": null,
+  "heures_pour_tout": 6.814715417718888,
+  "dollars": [
+   0.344446,
+   0.38759080000000007
+  ],
+  "dollars_pour_tout": [
+   217.06298028,
+   244.25197034400006
+  ]
+ },
+ "qwen": {
+  "justes": 47,
+  "secondes_par_demande": 80.25944781780242,
+  "secondes_total": 671.8904495239258,
+  "jetons_ecrits": 93365,
+  "jetons_lus": 71908,
+  "heures_pour_tout": 117.6144231891632
+ }
+}

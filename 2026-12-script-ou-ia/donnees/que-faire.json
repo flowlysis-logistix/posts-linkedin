@@ -1,0 +1,32 @@
+{
+ "demandes": 31509,
+ "annulees": 10431,
+ "part_offre_annulees": 0.39678701668617206,
+ "annulees_sans_retour": 9307,
+ "entre_30_et_35_jours": 7366,
+ "un_seul_jour_de_relance": 7570,
+ "aucune_relance": 1387,
+ "retours": 21870,
+ "retour_median_j": 7.77974662037037,
+ "retours_14_j": 0.8225880201188843,
+ "accordees": 17228,
+ "accordees_incompletes": 0.7340956582307872,
+ "duree_par_passages_incomplets": {
+  "0": 13.027549944138231,
+  "1": 17.068631775181537,
+  "2": 22.526632887853072,
+  "3": 28.940197003886148
+ },
+ "test": {
+  "dossiers": 500,
+  "desaccords_max": 16,
+  "accords_min": 484,
+  "chance_de_reussir": {
+   "0.99": 0.9999826994895712,
+   "0.98": 0.9742586465449795,
+   "0.97": 0.6656043657007191,
+   "0.96": 0.21580362277839674,
+   "0.95": 0.03429018659838849
+  }
+ }
+}

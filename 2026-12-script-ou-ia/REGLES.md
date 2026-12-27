@@ -42,3 +42,6 @@ But : montrer quel outil convient à quel problème, script ou IA. Pas de compar
 - **Qwen4 sur une autre machine** (27.12.2026, demande de Jonathan) : les mêmes 50 demandes, même modèle, moteur, réglages et charge, sur
   une RTX PRO 6000 Max-Q de 96 Go. Première passe écartée : une seconde série de demandes tournait en même temps sur le même serveur, ses
   temps sont faux (elle donnait 49 justes). Refaite en entier, seule : 43 justes, chiffre publié. `scripts/cinquante_rtx.py`.
+- **Que faire de ces chiffres, et cinq questions** (27.12.2026, demande de Jonathan, ajoutés après les résultats) : `scripts/que_faire.py` calcule
+  la part des offres annulées, les délais de réponse, les dossiers incomplets et le seuil de 484 accords sur 500 (binomiale exacte,
+  unilatérale, 95 %). Ce sont des constats, pas des gains mesurés. L'exemple de volume repose sur nos hypothèses.
